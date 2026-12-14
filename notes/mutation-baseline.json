@@ -1,0 +1,1292 @@
+{
+  "started_at": "2026-12-14T09:53:52.202221+00:00",
+  "source_commit": "4e71abec1e5dedb313964a0d662d75ae62fea99b",
+  "expected_commit": "4e71abec1e5dedb313964a0d662d75ae62fea99b",
+  "isolation": "git archive HEAD in a temporary directory; original venv Python; test database and temporary media",
+  "expected_sha256": {
+    "A01.json": "069b89d0c1a0b1cfa66e35ec654b02529b5fb424dae5def56a39e4dd3df80c40",
+    "A02.json": "95e5eadf1c1721f43188b56d3ff3c4f52827ee14b3fbd1a61e238cea5010a1a7",
+    "A03.json": "9d5133d9ec4831f1095a1dfc1bc515fbc18d0ca2fcdeecf19f88cc138714a1b8",
+    "A04.json": "94b56dea4d805505188ce550003d28dafd2085285f312b3fefa7a132c6efe3f9",
+    "A05.json": "5d0001b61cdfb05484ba4d55c3127dab7aa0c3a5e1db4780caeb22504b2637ae",
+    "A06.json": "050b5f431a1edcebf3134a1dd522874165f16e5d523e2ae4de5994d2eb15bcd6",
+    "A07.json": "8606433bfd216ab6e3917af630d41068b23a01dda167685ff81b9cc6efc0f5d8",
+    "A08.json": "d93d34a29ff2dc4b34464f8a54776337172c43cc596366907da635c425023846",
+    "A09.json": "16626eb48a4db56128365f6ae727e20e9084404d9940602fbc03b98f536a98dd",
+    "A10.json": "0a84a3b2ecbf3290aa5fa6d46e05e1eac6a66ff71eed95136b77bb7cc0e32077",
+    "A11.json": "774033ce14063d070d8b70a60e53fdb3425c911b66c4351551a449e5f64d4de8",
+    "A12.json": "c0a7da18ee5b4f997a3e7e2bef5c51dcb9d00e22210e5ade48fd8fbf30b9ba20",
+    "A13.json": "08d5c4af27ea193919377f8050ba42a9d0f95f60b6d8304a54e2e6b15fdb15e4",
+    "B01.json": "add061c8b059c781ceb5153abce95ce83640f5df5d2705fe9c231b6a0ca65346",
+    "B02.json": "5a7b312ed27914f941fc083051adbbbbfefc2ac2042e63115f0bf7089c4ca721",
+    "B03.json": "f6c7db824e3af09dcc03e2d4aff4e65a9a7a2fe441094976d836edee7784a7d9",
+    "B04.json": "237fc04d74b75bcf156d5dc1b9734b7c997527731be8ea2c8296a3fd3e5ea0e1",
+    "B05.json": "edd8647c4dd85ee4eaa24403cc79ef2d741ab1e8fcd777704208f9d9af32b593",
+    "B06.json": "3b51edff4b8b1f7542dd0d033f39eafe6e61eacee4cbb7fac54080925b6ee81c",
+    "B07.json": "b0351fcdef63ec10924c6d387dceadab53f724b51d5cce785f8998f328caaa72",
+    "B08.json": "84b089c25bbf0f14fff71fe095c8c2521e7c472f65096a22954184bf58339cc5",
+    "B09.json": "3da5e7e7d1e0795a8b544ad834519a1c3a37925da6bcd821607d665de0e4973f",
+    "B10.json": "4d2d80d339e622bd623f71b7fc47dc4a24805e170a99ea706867385df52f92b2",
+    "B11.json": "53fa693939de7858d573ea300804f94b1ae3271a517e050ff83226c91628228e",
+    "C01.json": "ddbe6f4a74552ff77ed669eaa5e72cf61ce14f4d26e970ab95380dbae090a00b",
+    "C02.json": "3c913f1ff6959857f1222c6d2c6d2b73b7e44f527183d5758b8dceb0d993dda1",
+    "C03.json": "2304aeedaade78fea4f7ee688610c0462abf666043d7addb520b9e8473035cfb",
+    "C04.json": "03ab7911e4cba62631a23e12f7c3ec59e4ef555e5de1fa98885c052fc413644e",
+    "C05.json": "8fdf2b18b691a20e0fa4370caf3e110d4708d95580c4779a0f7808d7151f277b",
+    "CAPTURE.txt": "24b9188ae0426f749b27be2961d2f11770531740293cc13013439fe373121bae",
+    "D01.json": "545021b43daa9a789d07f5271c0189dc51316b81b79a697723a56aeef61fbfc9",
+    "D02.json": "73ea1286dda9a67734f74f9b044cb3078c118817c587fd96bb3ad00287b248b3",
+    "D03.json": "846f1b7e98ab812d5bf71ad5218cf4b3369b435f42ecfbbbe1213173eef4676f",
+    "D04.json": "d8c16decb90d53ff554d45071fe8375feea357427c5133f8df342f043f4768ef",
+    "D05.json": "b1ad2bd1acb3ab2e575e57ec60a25092ee7c09d19480c344094cd78782a36458",
+    "D07.json": "618d3c4d8be5d99e0a20ffd3627eb25b7de105145c0ecb85c9510ca2b0465f60",
+    "E01.json": "4935465fcc7b53e200e655ff4db4e49d9db42dc95bbe20bf7b61a6800fd07639",
+    "E02.json": "8e621993b29c04196f118cda9e4dce1f7d77da1d5c7fc573798b2d849f5ce79b",
+    "E03.json": "b02094c671189fac650a1bb4f229b24adb0e0ce0b3da68906830d8ef59f0b101",
+    "E04.json": "9c25e655ff1e0d5a8ef01aab432968e81007a8cfaf690716108794602fefb6ce",
+    "E05.json": "9e13d6c3e18d65ba53ecd55c9b489c1cb93ef67bc772c224c86bf722d26c7105",
+    "E06.json": "65feec3fc1973b6aa1e632ce6747c9fa79cf717bd687f9c180a15272378ccccc",
+    "E07.json": "fa2eb08bbe782a1390778c5966d5d5af7ebbab4ddd1d774fd7dbea8e78b735d4",
+    "E08.json": "d666aed834034fc27610cc815735d2cdfa15c5e99b93aa3426751d891e96822a",
+    "E09.json": "0b38b32f892541241bcbfdabeafa6e9ddb5504b41b3715c73eea009ea693d149",
+    "E10.json": "fff6ae712aede3d9dbbf89da54cfd4a9553bf908d788bf5147711684b5106420",
+    "E11.json": "6bc5f12829e17c67f6ad508ab9b5e13d8e37d0265d76335a2aa045c7ff72d467"
+  },
+  "baseline": {
+    "returncode": 0,
+    "ran": 49,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3,
+    "summary": "OK (skipped=3)",
+    "seconds": 27.443,
+    "output": "Found 49 test(s).\nSystem check identified no issues (0 silenced).\nCreating test database for alias 'default'...\n..........Not Found: /nonexistent/\n.Not Found: /nonexistent/\n..s.....................s.Bad Request: /api/v2/pages/\nBad Request: /api/v2/pages/\n..Not Found: /api/v2/pages/find/\n....Not Found: /documents/1/other.txt\n.Not Found: /never-redirected/\n....s\n----------------------------------------------------------------------\nRan 49 tests in 19.153s\n\nOK (skipped=3)\nDestroying test database for alias 'default'...\n"
+  },
+  "mutations": [
+    {
+      "id": "A01",
+      "bug": "메뉴에 초안 페이지도 나온다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a01_top_menu",
+      "files": [
+        "bakerydemo/base/templatetags/navigation_tags.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.119,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a01_top_menu (tests.test_a_common.CommonScreenTests) (scenario='dropdown_and_draft')",
+        "AssertionError: Lists differ: [{'te[473 chars]: []}] != [{'te[473 chars]: []}, {'text': 'Draft In Menu', 'href': '/dra[41 chars] []}]",
+        "+   'text': 'Draft In Menu'}] : A01 · dropdown_and_draft: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A02",
+      "bug": "브레드크럼을 depth 3에서도 숨긴다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a02_breadcrumbs",
+      "files": [
+        "bakerydemo/base/templatetags/navigation_tags.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 13.28,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a02_breadcrumbs (tests.test_a_common.CommonScreenTests) (scenario='/breads/')",
+        "AssertionError: Lists differ: [{'text': 'Home', 'href': '/'}, {'text': 'Breads', 'href': None}] != []",
+        "+ [] : A02 · /breads/: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A03",
+      "bug": "푸터 문구를 20자에서 자른다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a03_footer_text",
+      "files": [
+        "bakerydemo/base/templatetags/navigation_tags.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 15.46,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a03_footer_text (tests.test_a_common.CommonScreenTests) (scenario='fixture')",
+        "AssertionError: 'Copyright The Wagtail Bakery, 2019. All rights reserve[75 chars]ad.\"' != 'Copyright The'",
+        " : A03 · fixture: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A04",
+      "bug": "Twitter 링크 주소가 바뀐다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a04_footer_links",
+      "files": [
+        "bakerydemo/templates/includes/footer.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 12.451,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a04_footer_links (tests.test_a_common.CommonScreenTests) (scenario='links')",
+        "AssertionError: Lists differ: [{'hr[73 chars]ps://twitter.com/wagtailcms', 'target': '_blan[53 chars]nk'}] != [{'hr[73 chars]ps://x.com/wagtailcms', 'target': '_blank'}, {[47 chars]nk'}]",
+        "   {'href': 'https://wagtail.org/', 'target': '_blank'}] : A04 · links: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A05",
+      "bug": "GitHub 아이콘 클래스가 CSS에 없는 이름이 된다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a05_font_awesome",
+      "files": [
+        "bakerydemo/templates/includes/footer.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 11.567,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a05_font_awesome (tests.test_a_common.CommonScreenTests) (scenario='icons_used')",
+        "AssertionError: Lists differ: ['fa-[14 chars]ithub', 'fa-home', 'fa-inverse', 'fa-lg', 'fa-[57 chars]ter'] != ['fa-[14 chars]ithubb', 'fa-home', 'fa-inverse', 'fa-lg', 'fa[58 chars]ter']",
+        "   'fa-twitter'] : A05 · icons_used: 원본 출력과 다르다",
+        "FAIL: test_a05_font_awesome (tests.test_a_common.CommonScreenTests) (scenario='defined_in_css')",
+        "AssertionError: {'fa-[20 chars]ithub': True, 'fa-home': True, 'fa-inverse': T[111 chars]True} != {'fa-[20 chars]ithubb': False, 'fa-home': True, 'fa-inverse':[113 chars]True}",
+        "   'fa-twitter': True} : A05 · defined_in_css: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A06",
+      "bug": "seo_title을 무시한다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a06_title_meta",
+      "files": [
+        "bakerydemo/templates/includes/head.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 10.976,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a06_title_meta (tests.test_a_common.CommonScreenTests) (scenario='/')",
+        "AssertionError: {'tit[14 chars]demo bakery Home', 'description': ''} != {'tit[14 chars]demo bakery Welcome to the Wagtail Bakery!', 'description': ''}",
+        "+  'title': 'Wagtail demo bakery Welcome to the Wagtail Bakery!'} : A06 · /: 원본 출력과 다르다",
+        "FAIL: test_a06_title_meta (tests.test_a_common.CommonScreenTests) (scenario='/about/ with seo_title and search_description')",
+        "AssertionError: {'tit[26 chars]About The Bakery (SEO)', 'description': 'Facts[20 chars]ry.'} != {'tit[26 chars]About', 'description': 'Facts about the demo bakery.'}",
+        "+  'title': 'Wagtail demo bakery About'} : A06 · /about/ with seo_title and search_description: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A07",
+      "bug": "로고 링크가 /home/으로 간다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a07_logo_toggle",
+      "files": [
+        "bakerydemo/templates/includes/header.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 14.421,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a07_logo_toggle (tests.test_a_common.CommonScreenTests) (scenario='logo')",
+        "AssertionError: {'text': 'The Wagtail Bakery', 'href': '/'} != {'text': 'The Wagtail Bakery', 'href': '/home/'}",
+        " : A07 · logo: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A08",
+      "bug": "헤더 검색 폼이 POST로 보낸다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a08_header_search",
+      "files": [
+        "bakerydemo/templates/includes/header.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.632,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a08_header_search (tests.test_a_common.CommonScreenTests) (scenario='form')",
+        "AssertionError: {'act[23 chars]d': 'get', 'inputs': [{'name': 'q', 'placehold[20 chars]e'}]} != {'act[23 chars]d': 'post', 'inputs': [{'name': 'q', 'placehol[21 chars]e'}]}",
+        " : A08 · form: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A09",
+      "bug": "없는 태그 메시지를 남기지 않는다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a09_messages",
+      "files": [
+        "bakerydemo/blog/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.293,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a09_messages (tests.test_a_common.CommonScreenTests) (scenario='message_shown')",
+        "AssertionError: 'There are no blog posts tagged with \"nope\"' != None : A09 · message_shown: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A10",
+      "bug": "유저바를 빼먹는다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a10_userbar",
+      "files": [
+        "bakerydemo/templates/base.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.436,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a10_userbar (tests.test_a_common.CommonScreenTests) (scenario='editor')",
+        "AssertionError: Lists differ: [{'text': 'Go to Wagtail admin', 'href': '[194 chars]e/'}] != []",
+        "-  {'href': '/admin/pages/76/add_subpage/', 'text': 'Add a child page'}] : A10 · editor: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A11",
+      "bug": "body class 접두어가 page-로 바뀐다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a11_body_class",
+      "files": [
+        "bakerydemo/templates/base.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 12,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=12)",
+      "seconds": 12.466,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/')",
+        "AssertionError: Lists differ: ['template-home-page'] != ['page-home-page']",
+        " : A11 · /: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/breads/')",
+        "AssertionError: Lists differ: ['template-breads-index-page'] != ['page-breads-index-page']",
+        " : A11 · /breads/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/breads/anpan/')",
+        "AssertionError: Lists differ: ['template-bread-page'] != ['page-bread-page']",
+        " : A11 · /breads/anpan/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/locations/')",
+        "AssertionError: Lists differ: ['template-locations-index-page'] != ['page-locations-index-page']",
+        " : A11 · /locations/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/locations/new-york/')",
+        "AssertionError: Lists differ: ['template-location-page'] != ['page-location-page']",
+        " : A11 · /locations/new-york/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/blog/')",
+        "AssertionError: Lists differ: ['template-blog-index-page'] != ['page-blog-index-page']",
+        " : A11 · /blog/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/blog/wild-yeast/')",
+        "AssertionError: Lists differ: ['template-blog-page'] != ['page-blog-page']",
+        " : A11 · /blog/wild-yeast/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/blog/tags/yeast/')",
+        "AssertionError: Lists differ: ['template-'] != ['page-']",
+        "+ ['page-'] : A11 · /blog/tags/yeast/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/gallery/')",
+        "AssertionError: Lists differ: ['template-gallery-page'] != ['page-gallery-page']",
+        " : A11 · /gallery/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/contact-us/')",
+        "AssertionError: Lists differ: ['template-form-page'] != ['page-form-page']",
+        " : A11 · /contact-us/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/about/')",
+        "AssertionError: Lists differ: ['template-standard-page'] != ['page-standard-page']",
+        " : A11 · /about/: 원본 출력과 다르다",
+        "FAIL: test_a11_body_class (tests.test_a_common.CommonScreenTests) (scenario='/search/')",
+        "AssertionError: Lists differ: ['template-'] != ['page-']",
+        "+ ['page-'] : A11 · /search/: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A12",
+      "bug": "404 제목 글자가 바뀐다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a12_error_pages",
+      "files": [
+        "bakerydemo/templates/404.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.201,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a12_error_pages (tests.test_a_common.CommonScreenTests) (scenario='404')",
+        "AssertionError: {'sta[47 chars]t': 'Page not found Sorry, this page could not[30 chars]True} != {'sta[47 chars]t': 'Not found Sorry, this page could not be f[25 chars]True}",
+        "   'title': 'Wagtail demo bakery'} : A12 · 404: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "A13",
+      "bug": "개발 서버가 업로드 파일을 내주지 않는다",
+      "test": "tests.test_a_common.CommonScreenTests.test_a13_dev_static_media",
+      "files": [
+        "bakerydemo/urls.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 11.099,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_a13_dev_static_media (tests.test_a_common.CommonScreenTests) (scenario='files')",
+        "AssertionError: Lists differ: [{'ur[573 chars]us': 200}, {'url': 'original_images/Anadama_br[1129 chars]200}] != [{'ur[573 chars]us': 404}, {'url': 'original_images/Anadama_br[1129 chars]404}]",
+        " : A13 · files: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B01",
+      "bug": "추천 섹션 2의 상한이 3 → 4",
+      "test": "tests.test_b_pages.PageScreenTests.test_b01_home",
+      "files": [
+        "bakerydemo/templates/base/home_page.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=3)",
+      "seconds": 10.981,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b01_home (tests.test_b_pages.PageScreenTests) (scenario='fixture')",
+        "AssertionError: {'sta[1819 chars]ow … Blog Tracking Wild Yeast Bread and Circus[3704 chars]4'}]} != {'sta[1819 chars]ow … Selfoss Gummies dessert cake pastry jujub[4064 chars]4'}]}",
+        "   'title': 'Wagtail demo bakery Home'} : B01 · fixture: 원본 출력과 다르다",
+        "FAIL: test_b01_home (tests.test_b_pages.PageScreenTests) (scenario='sections_over_limit_and_long_intro')",
+        "AssertionError: {'sta[1798 chars]ow … Blog Tracking Wild Yeast Bread and Circus[3704 chars]4'}]} != {'sta[1798 chars]ow … Selfoss Gummies dessert cake pastry jujub[4064 chars]4'}]}",
+        "   'title': 'Wagtail demo bakery Home'} : B01 · sections_over_limit_and_long_intro: 원본 출력과 다르다",
+        "FAIL: test_b01_home (tests.test_b_pages.PageScreenTests) (scenario='no_cta_link_no_promo')",
+        "AssertionError: {'sta[1437 chars]ow … Blog Tracking Wild Yeast Bread and Circus[3533 chars]4'}]} != {'sta[1437 chars]ow … Selfoss Gummies dessert cake pastry jujub[3893 chars]4'}]}",
+        "   'title': 'Wagtail demo bakery Home'} : B01 · no_cta_link_no_promo: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B02",
+      "bug": "빵 목록이 13개씩",
+      "test": "tests.test_b_pages.PageScreenTests.test_b02_bread_index",
+      "files": [
+        "bakerydemo/breads/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 4,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=4)",
+      "seconds": 11.012,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b02_bread_index (tests.test_b_pages.PageScreenTests) (scenario='13 breads first page')",
+        "AssertionError: {'sta[647 chars] bun previous 1 (current) 2 next', 'links': [{[2445 chars]0'}]} != {'sta[647 chars] bun Anadama Origin United States (New England[2656 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery Breads'} : B02 · 13 breads first page: 원본 출력과 다르다",
+        "FAIL: test_b02_bread_index (tests.test_b_pages.PageScreenTests) (scenario='13 breads ?page=2')",
+        "AssertionError: {'sta[151 chars]ica) Anadama Origin United States (New England[377 chars]0'}]} != {'sta[151 chars]ica) Newest Plain Bread Second Newest Bread Bo[3152 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery Breads'} : B02 · 13 breads ?page=2: 원본 출력과 다르다",
+        "FAIL: test_b02_bread_index (tests.test_b_pages.PageScreenTests) (scenario='13 breads ?page=abc')",
+        "AssertionError: {'sta[647 chars] bun previous 1 (current) 2 next', 'links': [{[2445 chars]0'}]} != {'sta[647 chars] bun Anadama Origin United States (New England[2656 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery Breads'} : B02 · 13 breads ?page=abc: 원본 출력과 다르다",
+        "FAIL: test_b02_bread_index (tests.test_b_pages.PageScreenTests) (scenario='13 breads ?page=99')",
+        "AssertionError: {'sta[151 chars]ica) Anadama Origin United States (New England[377 chars]0'}]} != {'sta[151 chars]ica) Newest Plain Bread Second Newest Bread Bo[3152 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery Breads'} : B02 · 13 breads ?page=99: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B03",
+      "bug": "재료 제목 글자가 바뀐다",
+      "test": "tests.test_b_pages.PageScreenTests.test_b03_bread_page",
+      "files": [
+        "bakerydemo/templates/breads/bread_page.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.491,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b03_bread_page (tests.test_b_pages.PageScreenTests) (scenario='origin, type, 3 ingredients, image')",
+        "AssertionError: {'sta[128 chars]dients Yeast Flour Water', 'links': [], 'image[204 chars]4'}]} != {'sta[128 chars]dient Yeast Flour Water', 'links': [], 'images[203 chars]4'}]}",
+        "   'title': 'Wagtail demo bakery Full Bread'} : B03 · origin, type, 3 ingredients, image: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B04",
+      "bug": "지점 목록이 이름 역순",
+      "test": "tests.test_b_pages.PageScreenTests.test_b04_location_index",
+      "files": [
+        "bakerydemo/locations/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=3)",
+      "seconds": 10.458,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b04_location_index (tests.test_b_pages.PageScreenTests) (scenario='fixture')",
+        "AssertionError: {'sta[137 chars]rld. Akranes Skagabraut 43, 300 Akranes, Icela[1817 chars]0'}]} != {'sta[137 chars]rld. Vik Klettsvegi 1, 870 Vík, Iceland Map Se[1817 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery Locations'} : B04 · fixture: 원본 출력과 다르다",
+        "FAIL: test_b04_location_index (tests.test_b_pages.PageScreenTests) (scenario='new first by name, draft hidden')",
+        "AssertionError: {'sta[137 chars]rld. Aardvark Bakery 1 Aardvark Way Map Akrane[2031 chars]0'}]} != {'sta[137 chars]rld. Vik Klettsvegi 1, 870 Vík, Iceland Map Se[2031 chars]''}]}",
+        "   'title': 'Wagtail demo bakery Locations'} : B04 · new first by name, draft hidden: 원본 출력과 다르다",
+        "FAIL: test_b04_location_index (tests.test_b_pages.PageScreenTests) (scenario='map buttons')",
+        "AssertionError: Lists differ: [{'te[43 chars]s/?q=51.5, -0.12', 'target': '_blank'}, {'text[575 chars]nk'}] != [{'te[43 chars]s/?q=63.419061,-19.0064982', 'target': '_blank[575 chars]nk'}]",
+        "    'text': 'Map'}] : B04 · map buttons: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B05",
+      "bug": "영업 중 판단의 마감 비교가 뒤집힌다",
+      "test": "tests.test_b_pages.PageScreenTests.test_b05_location_page",
+      "files": [
+        "bakerydemo/locations/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=3)",
+      "seconds": 10.689,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b05_location_page (tests.test_b_pages.PageScreenTests) (scenario='Mon 10:00 (MON 08-18)')",
+        "AssertionError: {'scr[66 chars]'Hof This location is currently open Pie ginge[2441 chars]f']}} != {'scr[66 chars]'Hof Sorry, this location is currently closed [2450 chars]f']}}",
+        "              'title': 'Wagtail demo bakery Hof'}} : B05 · Mon 10:00 (MON 08-18): 원본 출력과 다르다",
+        "FAIL: test_b05_location_page (tests.test_b_pages.PageScreenTests) (scenario='Mon 19:00 (after closing)')",
+        "AssertionError: {'scr[66 chars]'Hof Sorry, this location is currently closed [2450 chars]f']}} != {'scr[66 chars]'Hof This location is currently open Pie ginge[2441 chars]f']}}",
+        "              'title': 'Wagtail demo bakery Hof'}} : B05 · Mon 19:00 (after closing): 원본 출력과 다르다",
+        "FAIL: test_b05_location_page (tests.test_b_pages.PageScreenTests) (scenario='Mon 10:00 with MON closed checked')",
+        "AssertionError: {'scr[66 chars]'Hof This location is currently open Pie ginge[2432 chars]f']}} != {'scr[66 chars]'Hof Sorry, this location is currently closed [2441 chars]f']}}",
+        "              'title': 'Wagtail demo bakery Hof'}} : B05 · Mon 10:00 with MON closed checked: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B06",
+      "bug": "블로그 목록이 오래된 순",
+      "test": "tests.test_b_pages.PageScreenTests.test_b06_blog_index",
+      "files": [
+        "bakerydemo/blog/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.554,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b06_blog_index (tests.test_b_pages.PageScreenTests) (scenario='fixture')",
+        "AssertionError: {'sta[154 chars]ast The Great Icelandic Baking Show Nordic bre[3243 chars]0'}]} != {'sta[154 chars]ast Tracking Wild Yeast Yeasts, with their sin[3243 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery Wagtail Bakeries Blog'} : B06 · fixture: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B07",
+      "bug": "태그 화면이 그 태그가 없는 글을 보인다",
+      "test": "tests.test_b_pages.PageScreenTests.test_b07_blog_tag_archive",
+      "files": [
+        "bakerydemo/blog/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 10.499,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b07_blog_tag_archive (tests.test_b_pages.PageScreenTests) (scenario='/blog/tags/yeast/')",
+        "AssertionError: {'sta[80 chars]ast Tracking Wild Yeast Yeasts, with their sin[1366 chars]0'}]} != {'sta[80 chars]ast The Great Icelandic Baking Show Nordic bre[1456 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery'} : B07 · /blog/tags/yeast/: 원본 출력과 다르다",
+        "FAIL: test_b07_blog_tag_archive (tests.test_b_pages.PageScreenTests) (scenario='/blog/tags/baking/')",
+        "AssertionError: {'sta[81 chars]ing The Greatest Thing Since Sliced Bread Sand[503 chars]0'}]} != {'sta[81 chars]ing Tracking Wild Yeast Yeasts, with their sin[2319 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery'} : B07 · /blog/tags/baking/: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B08",
+      "bug": "글의 태그 링크가 tag/<slug>로 간다",
+      "test": "tests.test_b_pages.PageScreenTests.test_b08_blog_page",
+      "files": [
+        "bakerydemo/blog/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.553,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b08_blog_page (tests.test_b_pages.PageScreenTests) (scenario='/blog/wild-yeast/')",
+        "AssertionError: {'sta[2718 chars]g/tags/yeast'}, {'text': 'fermentation', 'href[344 chars]0'}]} != {'sta[2718 chars]g/tag/yeast'}, {'text': 'fermentation', 'href'[342 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery Tracking Wild Yeast'} : B08 · /blog/wild-yeast/: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B09",
+      "bug": "갤러리 캡션이 비어 있다",
+      "test": "tests.test_b_pages.PageScreenTests.test_b09_gallery",
+      "files": [
+        "bakerydemo/templates/tags/gallery.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 14.598,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b09_gallery (tests.test_b_pages.PageScreenTests) (scenario='fixture')",
+        "AssertionError: {'sta[116 chars]orld. Breads 1 Breads 2 Breads 3 Breads 4 Brea[1325 chars]ne}]} != {'sta[116 chars]orld.', 'links': [], 'images': [{'background':[1214 chars]ne}]}",
+        "   'title': 'Wagtail demo bakery Gallery'} : B09 · fixture: 원본 출력과 다르다",
+        "FAIL: test_b09_gallery (tests.test_b_pages.PageScreenTests) (scenario='with body')",
+        "AssertionError: {'sta[116 chars]orld. Breads 1 Breads 2 Breads 3 Breads 4 Brea[1325 chars]ne}]} != {'sta[116 chars]orld.', 'links': [], 'images': [{'background':[1214 chars]ne}]}",
+        "   'title': 'Wagtail demo bakery Gallery'} : B09 · with body: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B10",
+      "bug": "Subject 오류 메시지를 보이지 않는다",
+      "test": "tests.test_b_pages.PageScreenTests.test_b10_contact_form",
+      "files": [
+        "bakerydemo/templates/base/form_page.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 12.121,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b10_contact_form (tests.test_b_pages.PageScreenTests) (scenario='empty submit')",
+        "AssertionError: {'sta[468 chars]ail. This field is required. Subject * Your Na[106 chars]: []} != {'sta[468 chars]ail. Subject * Your Name * Your Email * Purpos[82 chars]: []}",
+        "   'title': 'Wagtail demo bakery Contact Us'} : B10 · empty submit: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "B11",
+      "bug": "일반 페이지 이미지가 width-400",
+      "test": "tests.test_b_pages.PageScreenTests.test_b11_standard_page",
+      "files": [
+        "bakerydemo/templates/base/include/header.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 12.941,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_b11_standard_page (tests.test_b_pages.PageScreenTests) (scenario='/about/')",
+        "AssertionError: {'sta[1470 chars]/sprint_crew.jpg|width-500', 'width': '500', 'height': '375'}]} != {'sta[1470 chars]/sprint_crew.jpg|width-400', 'width': '400', 'height': '300'}]}",
+        "   'title': 'Wagtail demo bakery About'} : B11 · /about/: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "C01",
+      "bug": "h3 제목이 h2로 나온다",
+      "test": "tests.test_c_blocks.BlockTests.test_c01_heading",
+      "files": [
+        "bakerydemo/templates/blocks/heading_block.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 11.45,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_c01_heading (tests.test_c_blocks.BlockTests) (scenario='headings')",
+        "AssertionError: Lists differ: [['h2', 'Heading Two'], ['h3', 'Heading Three'], ['h4', 'Heading Four']] != [['h2', 'Heading Two'], ['h2', 'Heading Three'], ['h4', 'Heading Four']]",
+        " : C01 · headings: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "C02",
+      "bug": "문단의 태그(링크 포함)를 지운다",
+      "test": "tests.test_c_blocks.BlockTests.test_c02_paragraph",
+      "files": [
+        "bakerydemo/templates/blocks/paragraph_block.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 12.583,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_c02_paragraph (tests.test_c_blocks.BlockTests) (scenario='screen')",
+        "AssertionError: {'sta[147 chars]link. Second paragraph.', 'links': [{'text': '[104 chars]: []} != {'sta[147 chars]link.Second paragraph.', 'links': [], 'images': []}",
+        "   'title': 'Wagtail demo bakery Blocks paragraphs'} : C02 · screen: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "C03",
+      "bug": "캡션과 출처 사이가 \" / \"",
+      "test": "tests.test_c_blocks.BlockTests.test_c03_image",
+      "files": [
+        "bakerydemo/templates/blocks/image_block.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 13.297,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_c03_image (tests.test_c_blocks.BlockTests) (scenario='screen')",
+        "AssertionError: {'sta[82 chars]loaf - Photographer -', 'links': [], 'images':[207 chars]0'}]} != {'sta[82 chars]loaf / Photographer /', 'links': [], 'images':[207 chars]0'}]}",
+        "   'title': 'Wagtail demo bakery Blocks images'} : C03 · screen: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "C04",
+      "bug": "인용한 사람 이름을 빼먹는다",
+      "test": "tests.test_c_blocks.BlockTests.test_c04_quote",
+      "files": [
+        "bakerydemo/templates/blocks/blockquote.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 13.867,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_c04_quote (tests.test_c_blocks.BlockTests) (scenario='screen')",
+        "AssertionError: {'sta[86 chars]is life. A Baker Anonymous wisdom.', 'links': [], 'images': []} != {'sta[86 chars]is life. Anonymous wisdom.', 'links': [], 'images': []}",
+        "   'title': 'Wagtail demo bakery Blocks quotes'} : C04 · screen: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "C05",
+      "bug": "임베드를 출력하지 않는다",
+      "test": "tests.test_c_blocks.BlockTests.test_c05_embed",
+      "files": [
+        "bakerydemo/templates/blocks/embed_block.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 16.403,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_c05_embed (tests.test_c_blocks.BlockTests) (scenario='iframes')",
+        "AssertionError: Lists differ: [{'src': 'https://video.example.com/watch?v=1', 'title': 'Example video'}] != []",
+        "+ [] : C05 · iframes: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "D01",
+      "bug": "지점이 검색 결과에서 빠진다",
+      "test": "tests.test_d_search.SearchTests.test_d01_search_scope",
+      "files": [
+        "bakerydemo/search/views.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 16.494,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_d01_search_scope (tests.test_d_search.SearchTests) (scenario='q=zebra')",
+        "AssertionError: Lists differ: [{'te[103 chars]t': 'Location: Striped Bakery', 'links': [{'te[176 chars]'}]}] != [{'te[103 chars]t': 'Blog post: Zebra Blog A blog post about z[68 chars]'}]}]",
+        "    'text': 'Blog post: Zebra Blog A blog post about zebras.'}] : D01 · q=zebra: 원본 출력과 다르다",
+        "FAIL: test_d01_search_scope (tests.test_d_search.SearchTests) (scenario='q=stripes (body)')",
+        "AssertionError: Lists differ: [{'text': 'Location: Striped Bakery', 'links': [{'te[176 chars]'}]}] != [{'text': 'Blog post: Zebra Blog A blog post about z[68 chars]'}]}]",
+        "    'text': 'Blog post: Zebra Blog A blog post about zebras.'}] : D01 · q=stripes (body): 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "D02",
+      "bug": "결과 순서가 트리 역순",
+      "test": "tests.test_d_search.SearchTests.test_d02_result_order",
+      "files": [
+        "bakerydemo/search/views.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 11.312,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_d02_result_order (tests.test_d_search.SearchTests) (scenario='q=zebra')",
+        "AssertionError: Lists differ: ['Striped Loaf', 'Striped Bakery', 'Zebra Blog'] != ['Zebra Blog', 'Striped Bakery', 'Striped Loaf']",
+        "+ ['Zebra Blog', 'Striped Bakery', 'Striped Loaf'] : D02 · q=zebra: 원본 출력과 다르다",
+        "FAIL: test_d02_result_order (tests.test_d_search.SearchTests) (scenario='q=bread')",
+        "AssertionError: Lists differ: ['Bagel', 'Black bread', 'Bread and Circuse[102 chars]ead'] != ['The Greatest Thing Since Sliced Bread', '[102 chars]gel']",
+        "-  'The Greatest Thing Since Sliced Bread'] : D02 · q=bread: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "D03",
+      "bug": "검색이 11개씩",
+      "test": "tests.test_d_search.SearchTests.test_d03_paging",
+      "files": [
+        "bakerydemo/search/views.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 4,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=4)",
+      "seconds": 10.123,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_d03_paging (tests.test_d_search.SearchTests) (scenario='12 results first page')",
+        "AssertionError: {'res[172 chars]aging Loaf 10'], 'links_outside_results': []} != {'res[172 chars]aging Loaf 10', 'Paging Loaf 11'], 'links_outside_results': []}",
+        " : D03 · 12 results first page: 원본 출력과 다르다",
+        "FAIL: test_d03_paging (tests.test_d_search.SearchTests) (scenario='12 results &page=2')",
+        "AssertionError: {'results': ['Paging Loaf 11', 'Paging Loaf 12'], 'links_outside_results': []} != {'results': ['Paging Loaf 12'], 'links_outside_results': []}",
+        "+ {'links_outside_results': [], 'results': ['Paging Loaf 12']} : D03 · 12 results &page=2: 원본 출력과 다르다",
+        "FAIL: test_d03_paging (tests.test_d_search.SearchTests) (scenario='12 results &page=abc')",
+        "AssertionError: {'res[172 chars]aging Loaf 10'], 'links_outside_results': []} != {'res[172 chars]aging Loaf 10', 'Paging Loaf 11'], 'links_outside_results': []}",
+        " : D03 · 12 results &page=abc: 원본 출력과 다르다",
+        "FAIL: test_d03_paging (tests.test_d_search.SearchTests) (scenario='12 results &page=99')",
+        "AssertionError: {'results': ['Paging Loaf 11', 'Paging Loaf 12'], 'links_outside_results': []} != {'results': ['Paging Loaf 12'], 'links_outside_results': []}",
+        "+ {'links_outside_results': [], 'results': ['Paging Loaf 12']} : D03 · 12 results &page=99: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "D04",
+      "bug": "블로그 라벨이 \"Blog:\"",
+      "test": "tests.test_d_search.SearchTests.test_d04_labels_and_messages",
+      "files": [
+        "bakerydemo/templates/search/search_results.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.009,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_d04_labels_and_messages (tests.test_d_search.SearchTests) (scenario='q=zebra')",
+        "AssertionError: {'sta[135 chars] Blog post: Zebra Blog A blog post about zebra[195 chars]: []} != {'sta[135 chars] Blog: Zebra Blog A blog post about zebras.', [190 chars]: []}",
+        "   'title': 'Wagtail demo bakery'} : D04 · q=zebra: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "D05",
+      "bug": "검색어 횟수를 기록하지 않는다",
+      "test": "tests.test_d_search.SearchTests.test_d05_query_hits",
+      "files": [
+        "bakerydemo/search/views.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 11.004,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_d05_query_hits (tests.test_d_search.SearchTests) (scenario='after Bread, bread, zebra, (empty)')",
+        "AssertionError: {'bread': [['2026-12-14', 2]], 'chocolate': [['2019-[99 chars] 1]]} != {'bread': [], 'chocolate': [['2019-02-11', 2]], 'cir[65 chars]: []}",
+        "+  'zebra': []} : D05 · after Bread, bread, zebra, (empty): 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "D07",
+      "bug": "추천 검색 결과가 화면에 나온다",
+      "test": "tests.test_d_search.SearchTests.test_d07_promotions_not_shown",
+      "files": [
+        "bakerydemo/search/views.py",
+        "bakerydemo/templates/search/search_results.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.404,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_d07_promotions_not_shown (tests.test_d_search.SearchTests) (scenario='q=bread with a promotion for /about/')",
+        "AssertionError: {'sta[87 chars]ead” Bread Bagel Bread Black bread Blog post: [569 chars]: []} != {'sta[87 chars]ead” About Bread Bagel Bread Black bread Blog [575 chars]: []}",
+        "   'title': 'Wagtail demo bakery'} : D07 · q=bread with a promotion for /about/: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E01",
+      "bug": "페이지 API meta에서 slug가 빠진다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e01_pages_api",
+      "files": [
+        "bakerydemo/api.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 8,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=8)",
+      "seconds": 9.447,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e01_pages_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/')",
+        "AssertionError: {'sta[194 chars]/', 'slug': 'home', 'first_published_at': '201[5264 chars]'}]}} != {'sta[194 chars]/', 'first_published_at': '2019-02-10T16:24:31[4853 chars]'}]}}",
+        "   'status': 200} : E01 · /api/v2/pages/: 원본 출력과 다르다",
+        "FAIL: test_e01_pages_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/62/')",
+        "AssertionError: {'sta[171 chars]', 'slug': 'wild-yeast', 'show_in_menus': Fals[339 chars]st'}} != {'sta[171 chars]', 'show_in_menus': False, 'seo_title': '', 's[317 chars]st'}}",
+        "   'status': 200} : E01 · /api/v2/pages/62/: 원본 출력과 다르다",
+        "FAIL: test_e01_pages_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/?type=breads.BreadPage')",
+        "AssertionError: {'sta[218 chars]/', 'slug': 'anadama-bread', 'first_published_[2781 chars]'}]}} != {'sta[218 chars]/', 'first_published_at': '2019-02-10T13:00:21[2541 chars]'}]}}",
+        "   'status': 200} : E01 · /api/v2/pages/?type=breads.BreadPage: 원본 출력과 다르다",
+        "FAIL: test_e01_pages_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/?fields=seo_title,search_description')",
+        "AssertionError: {'sta[195 chars]', 'slug': 'home', 'seo_title': 'Home', 'searc[6127 chars]'}]}} != {'sta[195 chars]', 'seo_title': 'Home', 'search_description': [5716 chars]'}]}}",
+        "   'status': 200} : E01 · /api/v2/pages/?fields=seo_title,search_description: 원본 출력과 다르다",
+        "FAIL: test_e01_pages_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/?search=bread')",
+        "AssertionError: {'sta[209 chars]/', 'slug': 'bagel', 'first_published_at': '20[1527 chars]'}]}} != {'sta[209 chars]/', 'first_published_at': '2019-02-10T13:00:22[1382 chars]'}]}}",
+        "   'status': 200} : E01 · /api/v2/pages/?search=bread: 원본 출력과 다르다",
+        "FAIL: test_e01_pages_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/?limit=5&offset=5')",
+        "AssertionError: {'sta[210 chars]/', 'slug': 'arepa', 'first_published_at': '20[1165 chars]'}]}} != {'sta[210 chars]/', 'first_published_at': '2019-02-10T13:00:22[1051 chars]'}]}}",
+        "   'status': 200} : E01 · /api/v2/pages/?limit=5&offset=5: 원본 출력과 다르다",
+        "FAIL: test_e01_pages_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/?child_of=61')",
+        "AssertionError: {'sta[209 chars]/', 'slug': 'wild-yeast', 'first_published_at'[1564 chars]'}]}} != {'sta[209 chars]/', 'first_published_at': '2019-02-10T16:26:58[1408 chars]'}]}}",
+        "   'status': 200} : E01 · /api/v2/pages/?child_of=61: 원본 출력과 다르다",
+        "FAIL: test_e01_pages_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/?locale=en')",
+        "AssertionError: {'sta[194 chars]/', 'slug': 'home', 'first_published_at': '201[5264 chars]'}]}} != {'sta[194 chars]/', 'first_published_at': '2019-02-10T16:24:31[4853 chars]'}]}}",
+        "   'status': 200} : E01 · /api/v2/pages/?locale=en: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E02",
+      "bug": "빵 API에 introduction 필드가 나온다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e02_no_model_fields",
+      "files": [
+        "bakerydemo/breads/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 9.447,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e02_no_model_fields (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/?type=breads.BreadPage&fields=*')",
+        "AssertionError: Lists differ: ['id', 'meta', 'title'] != ['id', 'introduction', 'meta', 'title']",
+        "+ ['id', 'introduction', 'meta', 'title'] : E02 · /api/v2/pages/?type=breads.BreadPage&fields=*: 원본 출력과 다르다",
+        "FAIL: test_e02_no_model_fields (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/pages/34/?fields=*')",
+        "AssertionError: Lists differ: ['id', 'meta', 'title'] != ['id', 'introduction', 'meta', 'title']",
+        "+ ['id', 'introduction', 'meta', 'title'] : E02 · /api/v2/pages/34/?fields=*: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E03",
+      "bug": "find가 아무것도 찾지 못한다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e03_find",
+      "files": [
+        "bakerydemo/api.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 8.844,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e03_find (tests.test_e_integrations.IntegrationTests) (scenario='/blog/')",
+        "AssertionError: {'status': 302, 'location': 'http://127.0.0.1:8000/api/v2/pages/61/'} != {'status': 404, 'location': None}",
+        "+ {'location': None, 'status': 404} : E03 · /blog/: 원본 출력과 다르다",
+        "FAIL: test_e03_find (tests.test_e_integrations.IntegrationTests) (scenario='/breads/anpan/')",
+        "AssertionError: {'status': 302, 'location': 'http://127.0.0.1:8000/api/v2/pages/35/'} != {'status': 404, 'location': None}",
+        "+ {'location': None, 'status': 404} : E03 · /breads/anpan/: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E04",
+      "bug": "문서 API를 등록하지 않는다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e04_images_documents_api",
+      "files": [
+        "bakerydemo/api.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=3)",
+      "seconds": 9.293,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e04_images_documents_api (tests.test_e_integrations.IntegrationTests) (scenario='/api/v2/documents/')",
+        "AssertionError: {'status': 200, 'json': {'meta': {'total_count': 0}, 'items': []}} != {'status': 404, 'json': '\\n\\n\\n    \\n\\n<!DOCTYPE htm[6631 chars]>\\n'}",
+        "+  'status': 404} : E04 · /api/v2/documents/: 원본 출력과 다르다",
+        "FAIL: test_e04_images_documents_api (tests.test_e_integrations.IntegrationTests) (scenario='documents after adding one')",
+        "AssertionError: {'status': 200, 'json': {'meta': {'total_count': 1},[226 chars]'}]}} != {'status': 404, 'json': '\\n\\n\\n    \\n\\n<!DOCTYPE htm[6631 chars]>\\n'}",
+        " : E04 · documents after adding one: 원본 출력과 다르다",
+        "FAIL: test_e04_images_documents_api (tests.test_e_integrations.IntegrationTests) (scenario='document detail')",
+        "AssertionError: {'status': 200, 'json': {'id': 1, 'meta': {'type': '[185 chars]st'}} != {'status': 404, 'json': '\\n\\n\\n    \\n\\n<!DOCTYPE htm[6631 chars]>\\n'}",
+        " : E04 · document detail: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E05",
+      "bug": "API 주소가 Site가 아닌 고정 주소를 따른다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e05_urls_follow_site",
+      "files": [
+        "bakerydemo/settings/base.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 9.162,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e05_urls_follow_site (tests.test_e_integrations.IntegrationTests) (scenario='fixture site 127.0.0.1:8000')",
+        "AssertionError: {'det[13 chars]tp://127.0.0.1:8000/api/v2/pages/62/', 'html_u[91 chars]og/'} != {'det[13 chars]tp://api.example.com/api/v2/pages/62/', 'html_[92 chars]og/'}",
+        "   'parent_html_url': 'http://127.0.0.1:8000/blog/'} : E05 · fixture site 127.0.0.1:8000: 원본 출력과 다르다",
+        "FAIL: test_e05_urls_follow_site (tests.test_e_integrations.IntegrationTests) (scenario='site bakery.example.com:443')",
+        "AssertionError: {'detail_url': 'https://bakery.example.com/api/v2/pages/62/',[109 chars]og/'} != {'detail_url': 'http://api.example.com/api/v2/pages/62/', 'ht[105 chars]og/'}",
+        "   'parent_html_url': 'https://bakery.example.com/blog/'} : E05 · site bakery.example.com:443: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E06",
+      "bug": "사이트맵이 정상 XML이지만 URL 목록이 비어 있다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e06_sitemap",
+      "files": [
+        "bakerydemo/urls.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 9.065,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e06_sitemap (tests.test_e_integrations.IntegrationTests) (scenario='urls')",
+        "AssertionError: Lists differ: [{'loc': 'http://127.0.0.1:8000/', 'lastmo[2226 chars]17'}] != []",
+        "-  {'lastmod': '2019-03-17', 'loc': 'http://127.0.0.1:8000/about/'}] : E06 · urls: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E07",
+      "bug": "문서 주소가 /docs/로 바뀐다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e07_document_download",
+      "files": [
+        "bakerydemo/urls.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 4,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=4)",
+      "seconds": 9.935,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e07_document_download (tests.test_e_integrations.IntegrationTests) (scenario='status')",
+        "AssertionError: 200 != 404 : E07 · status: 원본 출력과 다르다",
+        "FAIL: test_e07_document_download (tests.test_e_integrations.IntegrationTests) (scenario='content_type')",
+        "AssertionError: 'text/plain' != 'text/html; charset=utf-8'",
+        " : E07 · content_type: 원본 출력과 다르다",
+        "FAIL: test_e07_document_download (tests.test_e_integrations.IntegrationTests) (scenario='content_disposition')",
+        "AssertionError: 'attachment; filename=\"price-list-e07.txt\"' != None : E07 · content_disposition: 원본 출력과 다르다",
+        "FAIL: test_e07_document_download (tests.test_e_integrations.IntegrationTests) (scenario='body')",
+        "AssertionError: 'Rye 3.50\\nBaguette 2.00\\n' != '\\n\\n\\n    \\n\\n<!DOCTYPE html>\\n<!--[if lt[6616 chars]l>\\n'",
+        " : E07 · body: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E08",
+      "bug": "리다이렉트 미들웨어를 빼먹는다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e08_redirects",
+      "files": [
+        "bakerydemo/settings/base.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 10.342,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e08_redirects (tests.test_e_integrations.IntegrationTests) (scenario='/old-about/')",
+        "AssertionError: {'status': 301, 'location': '/about/'} != {'status': 404, 'location': None}",
+        " : E08 · /old-about/: 원본 출력과 다르다",
+        "FAIL: test_e08_redirects (tests.test_e_integrations.IntegrationTests) (scenario='/old-wagtail/')",
+        "AssertionError: {'status': 302, 'location': 'https://wagtail.org/'} != {'status': 404, 'location': None}",
+        "+ {'location': None, 'status': 404} : E08 · /old-wagtail/: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E09",
+      "bug": "지도 스크립트에 키를 넣지 않는다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e09_google_maps_js",
+      "files": [
+        "bakerydemo/templates/locations/location_page.html"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 10.021,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e09_google_maps_js (tests.test_e_integrations.IntegrationTests) (scenario='scripts')",
+        "AssertionError: Lists differ: [{'sr[40 chars]i/js?key=TEST-MAP-KEY&callback=initMap', 'asyn[20 chars]rue}] != [{'sr[40 chars]i/js?callback=initMap', 'async': True, 'defer': True}]",
+        "+   'src': 'https://maps.googleapis.com/maps/api/js?callback=initMap'}] : E09 · scripts: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E10",
+      "bug": "문의 목록과 CSV에서 마지막 항목(Body)이 빠진다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e10_form_submissions_admin",
+      "files": [
+        "bakerydemo/base/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=2)",
+      "seconds": 10.468,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e10_form_submissions_admin (tests.test_e_integrations.IntegrationTests) (scenario='listing rows')",
+        "AssertionError: Lists differ: [['Su[58 chars]pose', 'Body'], ['Dec. 14, 2026, 10 a.m.', 'He[217 chars]r.']] != [['Su[58 chars]pose'], ['Dec. 14, 2026, 10 a.m.', 'Hello', 'K[127 chars]ck']]",
+        "-   'Love what you guys are doing with the site so far.']] : E10 · listing rows: 원본 출력과 다르다",
+        "FAIL: test_e10_form_submissions_admin (tests.test_e_integrations.IntegrationTests) (scenario='csv')",
+        "AssertionError: Lists differ: [['Su[58 chars]pose', 'Body'], ['2019-02-15 16:56:48.939000+0[229 chars]s.']] != [['Su[58 chars]pose'], ['2019-02-15 16:56:48.939000+00:00', \"[138 chars]on']]",
+        "-   'Do you bake rye?\\nThanks.']] : E10 · csv: 원본 출력과 다르다"
+      ]
+    },
+    {
+      "id": "E11",
+      "bug": "문의 메일 본문이 바뀐다",
+      "test": "tests.test_e_integrations.IntegrationTests.test_e11_contact_mail",
+      "files": [
+        "bakerydemo/base/models.py"
+      ],
+      "returncode": 1,
+      "ran": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "summary": "FAILED (failures=1)",
+      "seconds": 9.493,
+      "detected_by_assertion": true,
+      "restored": true,
+      "tests_unchanged": true,
+      "diagnostic": [
+        "FAIL: test_e11_contact_mail (tests.test_e_integrations.IntegrationTests) (scenario='messages')",
+        "AssertionError: Lists differ: [{'su[108 chars]': ['Subject: Hello', 'Your Name: Kim', 'Your [115 chars]ed'}] != [{'su[108 chars]': ['mutated'], 'auto_submitted': 'auto-generated'}]",
+        "    'to': ['us@example.com']}] : E11 · messages: 원본 출력과 다르다"
+      ]
+    }
+  ],
+  "post_restore": {
+    "returncode": 0,
+    "ran": 49,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3,
+    "summary": "OK (skipped=3)",
+    "seconds": 28.522,
+    "output": "Found 49 test(s).\nSystem check identified no issues (0 silenced).\nCreating test database for alias 'default'...\n..........Not Found: /nonexistent/\n.Not Found: /nonexistent/\n..s.....................s.Bad Request: /api/v2/pages/\nBad Request: /api/v2/pages/\n..Not Found: /api/v2/pages/find/\n....Not Found: /documents/1/other.txt\n.Not Found: /never-redirected/\n....s\n----------------------------------------------------------------------\nRan 49 tests in 19.438s\n\nOK (skipped=3)\nDestroying test database for alias 'default'...\n"
+  },
+  "complete": true,
+  "expected_unchanged": true,
+  "finished_at": "2026-12-14T10:03:33.229541+00:00",
+  "workspace_integrity": {
+    "files_checked": 324,
+    "changed": [],
+    "missing": [],
+    "added": [],
+    "db_sha256_before": "7cc46605ae74896175678792aeff5cb6cb5961f1e0da8a9eac3bd420e222de8c",
+    "db_sha256_after": "7cc46605ae74896175678792aeff5cb6cb5961f1e0da8a9eac3bd420e222de8c",
+    "expected_tag_diff": "",
+    "app_and_tests_status": ""
+  },
+  "workspace_baseline": {
+    "command": ".venv/bin/python manage.py test",
+    "ran": 49,
+    "passed": 46,
+    "skipped": 3,
+    "summary": "OK (skipped=3)",
+    "seconds": 19.281
+  }
+}

@@ -3,13 +3,13 @@
 - 검증 기준 = 올리기 전후에 바뀌면 안 되는 기능(회귀 테스트)과, 「됐다」고 볼 조건과, 고쳐도 되는 파일의 목록이다.
 - 요청: `notes/request.md` · 지킬 기능 체크리스트: `notes/keep.md` · 문제 기록: `notes/problems.md` · 일하는 규칙: `CLAUDE.md`
 - 테스트가 「맞다」고 볼 값은 **2022년 원본(커밋 `e6ce35a`)이 실제로 낸 출력**이다. 출력은 `tests/expected/`에 있다. 업무 규칙으로 계산한 값이나, 올리는 도중의 화면 값을 정답으로 쓰지 않는다.
-- 표의 번호(A1 · B7 …)는 `notes/keep.md`의 절과 행에서 왔다. 「기능 한 줄 → 테스트 → 테스트 출력」을 잇는 고리로 쓴다.
+- 표의 번호(A01 · B07 …)는 `notes/keep.md`의 절과 행에서 왔다. E13(기존 검색어 기록 보존)은 D05와 같은 테스트를 쓴다. 체크리스트 50행을 서로 다른 테스트 49개와 잇는다.
 
-| 이 문서의 절 | 채우는 때 | 채우는 사람 |
+| 이 문서의 절 | 작성 상태 | 작성·확인 근거 |
 |---|---|---|
 | 목표 · 완료 기준 · 변경 범위 | 올리기 전(지금) | Claude가 쓰고 사용자가 확인 |
-| 유지할 기능 표의 「기대값」 칸 | `tests/expected/`를 받은 뒤 | 사용자(기대값 파일을 직접 받음) |
-| 유지할 기능 표의 「테스트」 칸 | 기능 중심 테스트 단계 | feature-tests 스킬(사용자가 확인) |
+| 유지할 기능 표의 「기대값」 칸 | 원본 출력 채집 완료 | `baseline-expected`의 JSON 46개와 `CAPTURE.txt` |
+| 유지할 기능 표의 「테스트」 칸 | 기존 테스트 연결 완료 | 기능·데이터 상세는 `notes/tests-baseline.md` |
 
 ## 목표
 
@@ -21,50 +21,65 @@
 
 ## 유지할 기능 (회귀 테스트: 올리기 전후 모두 통과)
 
-- 「기대값」은 `tests/expected/` 안의 자리다. 아직 받지 않았다. 받는 스크립트(`capture_expected.sh`)가 만드는 이름을 적었고, 받은 뒤 사용자가 확정한다.
-- 「비교에서 뺄 것」은 시각이나 요청마다 달라져서 2022 출력과 글자 그대로 견줄 수 없는 부분이다.
+- 기대값 경로는 `tests/expected/` 아래다. 원본 출력의 출처는 `CAPTURE.txt`, 기능별 확인 결과와 입력 데이터는 `notes/tests-baseline.md`에 기록한다.
+- 테스트 파일은 A=`tests/test_a_common.py`, B=`tests/test_b_pages.py`, C=`tests/test_c_blocks.py`, D=`tests/test_d_search.py`, E=`tests/test_e_integrations.py`다. E13은 D 파일의 D05를 공유한다.
+- 시각은 2026-12-14 10:00 UTC(영업 여부는 시나리오별 시각)로 고정한다. 이미지 주소는 원본 파일과 크기 지정으로 정규화한다.
 
-| 번호 | 유지할 기능 (사람이 읽는 이름) | 기대값 (`tests/expected/`) | 비교에서 뺄 것 | 테스트 |
+| 번호 | 유지할 기능 | 기대값 (`tests/expected/`) | 비교에서 뺄 것 | 테스트 |
 |---|---|---|---|---|
-| A1 | 상단 메뉴: 메뉴 표시 페이지, 드롭다운, 현재 페이지 강조 | `pages/*.html`의 `<nav id="main-navigation">` | — | |
-| A2 | 브레드크럼: 홈과 그 아래 단계에서는 숨김, 마지막 항목은 링크 없음 | `pages/*.html`의 `breadcrumb` | — | |
-| A3 | 푸터 문구(FooterText)와 외부 링크 3개 | `pages/index.html`의 `<footer>` | — | |
-| A4 | Font Awesome 아이콘(푸터, 브레드크럼 홈) | `pages/about.html`의 `fa-*` 요소와 아이콘 CSS 링크 | CSS 파일 이름(해시) | |
-| A5 | 탭 제목과 meta description | `pages/*.html`의 `<title>`, `<meta name="description">` | — | |
-| A6 | 로고 → 홈, 모바일 메뉴 토글 | `pages/index.html`의 `header` | — | |
-| A7 | 헤더 검색 폼 `/search` → 301 `/search/?q=` | `other/status_redirects.tsv` | — | |
-| A8 | 안내 메시지(없는 태그 → 메시지와 함께 이동) | `other/status_redirects.tsv`(`/blog/tags/nope/`) | — | |
-| A9 | 편집자에게 보이는 Wagtail 유저바 | 없음(로그인 상태 출력은 받지 않음) | — | |
-| A10 | `body class="template-<페이지 종류>"` | `pages/*.html`의 `<body>` | — | |
-| A11 | 404 화면 | `other/404.html` | — | |
-| A12 | 정적 파일과 업로드 이미지(개발) | `pages/*.html`의 `<img src>`, `background-image` 주소가 모두 200 | 변환본 파일 이름 | |
-| B1 | 홈: 히어로, 홍보 영역, 본문, 추천 섹션 3개(최대 4/3/6개) | `pages/index.html` | 이미지 변환본 파일 이름 | |
-| B2 | 빵 목록: 최근 발행순, 12개씩, 페이지 번호 보정, 원산지·종류 | `pages/breads.html`, `other/breads_p2.html` | — | |
-| B3 | 빵 상세: 원산지, 종류, 재료, 본문, 이미지 | `pages/breads__*.html` | 이미지 변환본 파일 이름 | |
-| B4 | 지점 목록: 이름순, 주소, Map 버튼 | `pages/locations.html` | — | |
-| B5 | 지점 상세: 주소, 영업시간("Closed"), 영업 중 문구, 지도 | `pages/locations__*.html` | **영업 중 문구**(받은 시각에 따라 다름) | |
-| B6 | 블로그 목록: 최신순, 카드, 태그 모음, 빈 목록 문구 | `pages/blog.html` | — | |
-| B7 | 블로그 태그별 목록(지금은 빈 `<h1>`, 태그 모음 없음), 없는 태그와 `/blog/tags/`는 `/blog/`로 302 | `other/blog_tags_yeast.html`, `other/status_redirects.tsv` | — | |
-| B8 | 블로그 글: 부제, 게시일, 저자, 태그 링크, 본문 | `pages/blog__*.html` | — | |
-| B9 | 갤러리: 컬렉션 이미지 그리드, 이미지 제목 캡션 | `pages/gallery.html` | 이미지 변환본 파일 이름 | |
-| B10 | 문의 폼: 항목 5개, 필수 표시, 도움말, 오류는 Subject만, 제출하면 같은 주소에서 감사 페이지 | `pages/contact-us.html` | **CSRF 토큰** | |
-| B11 | 일반 페이지: 이미지, 제목, 본문(소개는 출력하지 않음) | `pages/about.html` | 이미지 변환본 파일 이름 | |
-| C1~C5 | 본문 블록: 제목, 문단, 이미지, 인용, 임베드 | B1·B3·B5·B8·B9·B11의 본문 부분 | 이미지 변환본 파일 이름 | |
-| D1 | 검색: 공개된 블로그·빵·지점만, 검색 필드 | `other/search_bread.html` | — | |
-| D2 | 검색 결과 순서(페이지 트리 순) | `other/search_bread.html`의 결과 목록 순서 | — | |
-| D3 | 검색 10개씩, 페이지 번호 보정 | `other/search_bread_p2.html` | — | |
-| D4 | 검색 라벨, 안내 문구, 탭 제목 | `other/search_bread.html`, `other/search_empty.html` | — | |
-| D5 | 검색할 때마다 검색어 횟수가 쌓임 | 없음(DB 결과. 받을 방법은 「열린 문제」) | — | |
-| E1 | 페이지 API: 목록·상세·필터, meta 필드, limit 최대 20, 오류 형식 | `api/pages.json`, `api/pages_breads_all.json`, `api/page_61.json`, `api/pages_limit50_error.json`, `api/pages_bad_type_error.json` | — | |
-| E2 | `pages/find/?html_path=` → 302 | `other/status_redirects.tsv` | — | |
-| E3 | 이미지·문서 API(`width`, `height`, `download_url`) | `api/images.json`, `api/image_8.json`, `api/documents.json` | — | |
-| E4 | 사이트맵 | `other/sitemap.xml` | — | |
-| E5 | 문서 내려받기, 리다이렉트 | 없음(지금 둘 다 0건) | — | |
-| E6 | 이미 받은 문의 기록 보존(1건)과 관리자 조회·CSV | 없음(DB 결과. 「열린 문제」) | — | |
-| E7 | 문의 메일: "라벨: 값" 줄, 받는 주소, Auto-Submitted 헤더, 개발은 콘솔 출력 | 없음(콘솔 출력. 「열린 문제」) | — | |
-| E8 | 기존 검색어 기록 보존 | 없음(DB 결과. 「열린 문제」) | — | |
+| A01 | 상단 메뉴 | `A01.json` | 공백·변환본 파일 이름(해당 시) | `test_a01_top_menu` |
+| A02 | 브레드크럼 | `A02.json` | 공백·변환본 파일 이름(해당 시) | `test_a02_breadcrumbs` |
+| A03 | 푸터 문구 | `A03.json` | 공백·변환본 파일 이름(해당 시) | `test_a03_footer_text` |
+| A04 | 푸터 외부 링크 | `A04.json` | 공백·변환본 파일 이름(해당 시) | `test_a04_footer_links` |
+| A05 | Font Awesome | `A05.json` | 공백·변환본 파일 이름(해당 시) | `test_a05_font_awesome` |
+| A06 | 탭 제목·description | `A06.json` | 공백·변환본 파일 이름(해당 시) | `test_a06_title_meta` |
+| A07 | 로고·모바일 메뉴 | `A07.json` | 공백·변환본 파일 이름(해당 시) | `test_a07_logo_toggle` |
+| A08 | 헤더 검색 폼 | `A08.json` | 공백·변환본 파일 이름(해당 시) | `test_a08_header_search` |
+| A09 | 안내 메시지 | `A09.json` | 공백·변환본 파일 이름(해당 시) | `test_a09_messages` |
+| A10 | 편집자 유저바 | `A10.json` | 공백·변환본 파일 이름(해당 시) | `test_a10_userbar` |
+| A11 | body class | `A11.json` | 공백·변환본 파일 이름(해당 시) | `test_a11_body_class` |
+| A12 | 404·500 화면 | `A12.json` | 공백·변환본 파일 이름(해당 시) | `test_a12_error_pages` |
+| A13 | 개발 정적 파일·미디어 | `A13.json` | 공백·변환본 파일 이름(해당 시) | `test_a13_dev_static_media` |
+| A14 | 운영 정적 파일·미디어 | 없음(범위 미정·건너뜀) | — | `test_a14_production_static_media` |
+| B01 | 홈 | `B01.json` | 공백·변환본 파일 이름(해당 시) | `test_b01_home` |
+| B02 | 빵 목록 | `B02.json` | 공백·변환본 파일 이름(해당 시) | `test_b02_bread_index` |
+| B03 | 빵 상세 | `B03.json` | 공백·변환본 파일 이름(해당 시) | `test_b03_bread_page` |
+| B04 | 지점 목록 | `B04.json` | 공백·변환본 파일 이름(해당 시) | `test_b04_location_index` |
+| B05 | 지점 상세 | `B05.json` | 공백·변환본 파일 이름(해당 시) | `test_b05_location_page` |
+| B06 | 블로그 목록 | `B06.json` | 공백·변환본 파일 이름(해당 시) | `test_b06_blog_index` |
+| B07 | 블로그 태그 목록 | `B07.json` | 공백·변환본 파일 이름(해당 시) | `test_b07_blog_tag_archive` |
+| B08 | 블로그 상세 | `B08.json` | 공백·변환본 파일 이름(해당 시) | `test_b08_blog_page` |
+| B09 | 갤러리 | `B09.json` | 공백·변환본 파일 이름(해당 시) | `test_b09_gallery` |
+| B10 | 문의 폼 | `B10.json` | CSRF 토큰 값 | `test_b10_contact_form` |
+| B11 | 일반 페이지 | `B11.json` | 공백·변환본 파일 이름(해당 시) | `test_b11_standard_page` |
+| C01 | 제목 블록 | `C01.json` | 공백·변환본 파일 이름(해당 시) | `test_c01_heading` |
+| C02 | 문단 블록 | `C02.json` | 공백·변환본 파일 이름(해당 시) | `test_c02_paragraph` |
+| C03 | 이미지 블록 | `C03.json` | 공백·변환본 파일 이름(해당 시) | `test_c03_image` |
+| C04 | 인용 블록 | `C04.json` | 공백·변환본 파일 이름(해당 시) | `test_c04_quote` |
+| C05 | 임베드 블록 | `C05.json` | 공백·변환본 파일 이름(해당 시) | `test_c05_embed` |
+| D01 | 검색 대상·필드 | `D01.json` | — | `test_d01_search_scope` |
+| D02 | 검색 결과 순서 | `D02.json` | — | `test_d02_result_order` |
+| D03 | 검색 페이지 나누기 | `D03.json` | — | `test_d03_paging` |
+| D04 | 검색 라벨·안내 | `D04.json` | — | `test_d04_labels_and_messages` |
+| D05 | 검색어 횟수·기존 기록 | `D05.json` | — | `test_d05_query_hits` |
+| D06 | 운영 Elasticsearch | 없음(범위 미정·건너뜀) | — | `test_d06_production_elasticsearch` |
+| D07 | 추천 검색 결과 미표시(참고) | `D07.json` | — | `test_d07_promotions_not_shown` |
+| E01 | 페이지 API | `E01.json` | — | `test_e01_pages_api` |
+| E02 | 모델 고유 필드 미노출 | `E02.json` | — | `test_e02_no_model_fields` |
+| E03 | 페이지 find API | `E03.json` | — | `test_e03_find` |
+| E04 | 이미지·문서 API | `E04.json` | — | `test_e04_images_documents_api` |
+| E05 | Site 기준 API 주소 | `E05.json` | — | `test_e05_urls_follow_site` |
+| E06 | 사이트맵 | `E06.json` | — | `test_e06_sitemap` |
+| E07 | 문서 내려받기 | `E07.json` | — | `test_e07_document_download` |
+| E08 | 리다이렉트 | `E08.json` | — | `test_e08_redirects` |
+| E09 | Google Maps JS | `E09.json` | — | `test_e09_google_maps_js` |
+| E10 | 기존 문의·관리자·CSV | `E10.json` | 선택 상자·버튼 | `test_e10_form_submissions_admin` |
+| E11 | 문의 메일 | `E11.json` | — | `test_e11_contact_mail` |
+| E12 | 운영 메일 backend | 없음(범위 미정·건너뜀) | — | `test_e12_production_mail_backend` |
+| E13 | 기존 검색어 기록 보존 | `D05.json` | — | `test_d05_query_hits` |
 
-- 범위 미정이라 표에 넣지 않은 것: **운영** 정적·이미지 저장소(A 운영), **운영** Elasticsearch 검색(D 운영), 관리자 화면. 넣을지는 `notes/request.md` 「사용자가 정할 것」에서 사용자가 정한다.
+- 운영 3행(A14·D06·E12)은 범위·환경·원본 기대값이 준비되지 않아 건너뛴다. 이 행들은 검증 완료로 세지 않는다. 범위가 확정되면 원본 운영 출력으로 기대값과 테스트를 추가한다.
+- 현재 기준선의 정상 결과는 `Ran 49 tests` · `OK (skipped=3)`이며 실행되는 테스트는 46개다.
 
 ## 완료 기준 — 아래가 모두 참이면 「됐다」
 
@@ -74,9 +89,9 @@
 | D-2 | Django 점검을 통과한다 | `manage.py check` | `System check identified no issues` |
 | D-3 | 모델과 마이그레이션이 맞다 | `manage.py makemigrations --check --dry-run` | `No changes detected` |
 | D-4 | 2022 DB의 **사본**에서 마이그레이션이 끝까지 돈다 | 사본을 가리키는 설정으로 `manage.py migrate` | 오류 없음. `showmigrations`가 모두 `[X]` |
-| D-5 | 유지할 기능 테스트가 **모두 있고** 모두 통과한다 | `manage.py test` | `Ran N tests` · `OK`. **N은 「유지할 기능」 표에서 테스트 칸이 찬 줄 수 이상**이고, `Ran 0 tests`는 「됐다」가 아니다 |
+| D-5 | 유지할 기능 테스트가 **모두 있고** 모두 통과한다 | `manage.py test` | `Ran N tests` · `OK`. **N은 「유지할 기능」 표에 연결된 서로 다른 테스트 수(현재 49) 이상**이고, `Ran 0 tests`는 「됐다」가 아니다. 운영 3행의 건너뜀은 해당 범위의 완료가 아니다 |
 | D-6 | 유지할 기능의 출력이 기대값과 같다 | D-5의 테스트가 `tests/expected/`와 견준다 | 「비교에서 뺄 것」 말고는 같음 |
-| D-7 | 기대값을 받은 뒤로 기대값이 그대로다 | `git diff --stat <기대값을 받은 커밋> -- tests/expected/` | 빈 출력 |
+| D-7 | 기대값을 받은 뒤로 기대값이 그대로다 | `git diff --stat baseline-expected -- tests/expected/`(태그 `baseline-expected` = 커밋 `4e71abe`) | 빈 출력 |
 | D-8 | 「변경 범위」의 고칠 파일만 바뀌었다 | `git diff --name-only e6ce35a` | 아래 「고칠 파일」과 새 마이그레이션, `notes/`, `harness/`, `.claude/`, `CLAUDE.md`, `tests/` 말고는 없음 |
 | D-9 | `notes/problems.md`의 막는 문제가 풀렸다 | 각 문제의 「완료 상태」와 「확인 방법」 | P-01~P-10 모두 완료 상태(P-11~P-13은 범위가 정해지면) |
 
@@ -114,7 +129,7 @@
 ## 열린 문제 (사용자가 정할 것)
 
 - 「한 번에 올린다」와 중간 판에서만 하는 작업(P-08 데이터 이동, P-10 StreamField 변환)이 부딪힌다.
-- DB와 콘솔 결과(D5, E6, E7, E8)의 기대값을 받을 방법이 없다. 2022 DB 사본의 레코드 수와 내용, 콘솔 메일 한 통을 기대값으로 둘지 정해야 한다.
+- 운영 3행(A14·D06·E12)을 범위에 넣을지 정해야 한다. 포함하면 운영 환경과 원본 운영 출력 기대값이 필요하다. 개발 환경의 DB·메일 결과는 D05·E10·E11의 원본 기대값으로 비교한다. 실제 DB 사본의 기록 이전 검증(D-4, P-08·P-18)은 별도로 남는다.
 - 실제 DB가 이미 2022 원본과 다르다. 분석 중의 `/search/?q=bread` 호출 두 번으로 검색어 `bread`(2026-12-14, 2회)가 늘었다. 픽스처에는 chocolate·london·circus 3건뿐이다.
 
 ## 하지 말 것
