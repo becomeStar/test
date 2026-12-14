@@ -1,0 +1,14 @@
+{
+  "/blog/": {
+    "status": 302,
+    "location": "http://127.0.0.1:8000/api/v2/pages/61/"
+  },
+  "/breads/anpan/": {
+    "status": 302,
+    "location": "http://127.0.0.1:8000/api/v2/pages/35/"
+  },
+  "/nope/": {
+    "status": 404,
+    "location": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "/api/v2/pages/?type=breads.BreadPage&fields=*": [
+    "id",
+    "meta",
+    "title"
+  ],
+  "/api/v2/pages/34/?fields=*": [
+    "id",
+    "meta",
+    "title"
+  ],
+  "/api/v2/pages/?type=blog.BlogPage&fields=*": [
+    "id",
+    "meta",
+    "title"
+  ]
+}

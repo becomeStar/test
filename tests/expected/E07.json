@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "content_type": "text/plain",
+  "content_disposition": "attachment; filename=\"price-list-e07.txt\"",
+  "body": "Rye 3.50\nBaguette 2.00\n",
+  "wrong file name": 404
+}

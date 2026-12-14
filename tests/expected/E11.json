@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "messages": [
+    {
+      "subject": "Contact message from Wagtail Demo site",
+      "to": [
+        "us@example.com"
+      ],
+      "from": "you@example.com",
+      "body": [
+        "Subject: Hello",
+        "Your Name: Kim",
+        "Your Email: kim@example.com",
+        "Purpose: Question",
+        "Body: Do you bake rye?",
+        "Thanks."
+      ],
+      "auto_submitted": "auto-generated"
+    }
+  ]
+}

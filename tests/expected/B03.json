@@ -1,0 +1,49 @@
+{
+  "/breads/anpan/": {
+    "status": 200,
+    "title": "Wagtail demo bakery Anpan",
+    "text": "Anpan Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class. Origin Japan Type Sweet bun",
+    "links": [],
+    "images": [
+      {
+        "alt": "Bunanpankatori",
+        "src": "original_images/Bean-jam-bunanpankatori-cityjapan.JPG|width-500",
+        "width": "500",
+        "height": "400"
+      },
+      {
+        "alt": "Bunanpankatori",
+        "src": "original_images/Bean-jam-bunanpankatori-cityjapan.JPG|width-500",
+        "width": "500",
+        "height": "400"
+      }
+    ]
+  },
+  "origin, type, 3 ingredients, image": {
+    "status": 200,
+    "title": "Wagtail demo bakery Full Bread",
+    "text": "Full Bread Has everything. full body Origin Egypt Type asdf Ingredients Yeast Flour Water",
+    "links": [],
+    "images": [
+      {
+        "alt": "Breads 1",
+        "src": "original_images/breads1.jpg|width-500",
+        "width": "500",
+        "height": "384"
+      },
+      {
+        "alt": "Breads 1",
+        "src": "original_images/breads1.jpg|width-500",
+        "width": "500",
+        "height": "384"
+      }
+    ]
+  },
+  "no origin, type, ingredients, image": {
+    "status": 200,
+    "title": "Wagtail demo bakery Bare Bread",
+    "text": "Bare Bread No origin, type, image or ingredients. bare body",
+    "links": [],
+    "images": []
+  }
+}

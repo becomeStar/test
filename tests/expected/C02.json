@@ -1,0 +1,18 @@
+{
+  "screen": {
+    "status": 200,
+    "title": "Wagtail demo bakery Blocks paragraphs",
+    "text": "Blocks paragraphs Bold and italic text with an internal link and an external link. Second paragraph.",
+    "links": [
+      {
+        "text": "internal link",
+        "href": "/about/"
+      },
+      {
+        "text": "external link",
+        "href": "https://example.com/"
+      }
+    ],
+    "images": []
+  }
+}

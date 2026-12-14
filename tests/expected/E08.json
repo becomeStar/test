@@ -1,0 +1,22 @@
+{
+  "/old-about": {
+    "status": 301,
+    "location": "/old-about/"
+  },
+  "/old-about/": {
+    "status": 301,
+    "location": "/about/"
+  },
+  "/old-wagtail": {
+    "status": 301,
+    "location": "/old-wagtail/"
+  },
+  "/old-wagtail/": {
+    "status": 302,
+    "location": "https://wagtail.org/"
+  },
+  "/never-redirected/": {
+    "status": 404,
+    "location": null
+  }
+}

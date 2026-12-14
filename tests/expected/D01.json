@@ -1,0 +1,107 @@
+{
+  "q=bread": [
+    {
+      "text": "Bread Bagel",
+      "links": [
+        {
+          "text": "Bagel",
+          "href": "/breads/bagel/"
+        }
+      ]
+    },
+    {
+      "text": "Bread Black bread",
+      "links": [
+        {
+          "text": "Black bread",
+          "href": "/breads/black-bread/"
+        }
+      ]
+    },
+    {
+      "text": "Blog post: Bread and Circuses",
+      "links": [
+        {
+          "text": "Bread and Circuses",
+          "href": "/blog/bread-circuses/"
+        }
+      ]
+    },
+    {
+      "text": "Blog post: The Great Icelandic Baking Show",
+      "links": [
+        {
+          "text": "The Great Icelandic Baking Show",
+          "href": "/blog/icelandic-baking/"
+        }
+      ]
+    },
+    {
+      "text": "Blog post: The Joy of (Baking) Soda",
+      "links": [
+        {
+          "text": "The Joy of (Baking) Soda",
+          "href": "/blog/joy-baking-soda/"
+        }
+      ]
+    },
+    {
+      "text": "Blog post: The Greatest Thing Since Sliced Bread",
+      "links": [
+        {
+          "text": "The Greatest Thing Since Sliced Bread",
+          "href": "/blog/sliced-bread/"
+        }
+      ]
+    }
+  ],
+  "q=zebra": [
+    {
+      "text": "Bread Striped Loaf",
+      "links": [
+        {
+          "text": "Striped Loaf",
+          "href": "/breads/striped-loaf/"
+        }
+      ]
+    },
+    {
+      "text": "Location: Striped Bakery",
+      "links": [
+        {
+          "text": "Striped Bakery",
+          "href": "/locations/striped/"
+        }
+      ]
+    },
+    {
+      "text": "Blog post: Zebra Blog A blog post about zebras.",
+      "links": [
+        {
+          "text": "Zebra Blog",
+          "href": "/blog/zebra-blog/"
+        }
+      ]
+    }
+  ],
+  "q=stripes (body)": [
+    {
+      "text": "Location: Striped Bakery",
+      "links": [
+        {
+          "text": "Striped Bakery",
+          "href": "/locations/striped/"
+        }
+      ]
+    },
+    {
+      "text": "Blog post: Zebra Blog A blog post about zebras.",
+      "links": [
+        {
+          "text": "Zebra Blog",
+          "href": "/blog/zebra-blog/"
+        }
+      ]
+    }
+  ]
+}

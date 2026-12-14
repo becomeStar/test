@@ -1,0 +1,26 @@
+{
+  "/": {
+    "title": "Wagtail demo bakery Home",
+    "description": ""
+  },
+  "/about/": {
+    "title": "Wagtail demo bakery About",
+    "description": ""
+  },
+  "/breads/anpan/": {
+    "title": "Wagtail demo bakery Anpan",
+    "description": ""
+  },
+  "/blog/wild-yeast/": {
+    "title": "Wagtail demo bakery Tracking Wild Yeast",
+    "description": ""
+  },
+  "/search/?q=bread": {
+    "title": "Wagtail demo bakery",
+    "description": ""
+  },
+  "/about/ with seo_title and search_description": {
+    "title": "Wagtail demo bakery About The Bakery (SEO)",
+    "description": "Facts about the demo bakery."
+  }
+}

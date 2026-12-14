@@ -1,0 +1,22 @@
+{
+  "screen": {
+    "status": 200,
+    "title": "Wagtail demo bakery Blocks images",
+    "text": "Blocks images A loaf - Photographer -",
+    "links": [],
+    "images": [
+      {
+        "alt": "Breads 1",
+        "src": "original_images/breads1.jpg|fill-600x600",
+        "width": "600",
+        "height": "600"
+      },
+      {
+        "alt": "Breads 2",
+        "src": "original_images/breads2.jpg|fill-600x600",
+        "width": "600",
+        "height": "600"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "bread_detail": [
+    {
+      "text": "Breads",
+      "href": "/breads/",
+      "active": true,
+      "submenu": []
+    },
+    {
+      "text": "Locations",
+      "href": "/locations/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact-us/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "About",
+      "href": "/about/",
+      "active": false,
+      "submenu": []
+    }
+  ],
+  "home": [
+    {
+      "text": "Breads",
+      "href": "/breads/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Locations",
+      "href": "/locations/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact-us/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "About",
+      "href": "/about/",
+      "active": false,
+      "submenu": []
+    }
+  ],
+  "dropdown_and_draft": [
+    {
+      "text": "Breads",
+      "href": "/breads/",
+      "active": false,
+      "submenu": [
+        {
+          "text": "Anpan",
+          "href": "/breads/anpan/"
+        }
+      ]
+    },
+    {
+      "text": "Locations",
+      "href": "/locations/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact-us/",
+      "active": false,
+      "submenu": []
+    },
+    {
+      "text": "About",
+      "href": "/about/",
+      "active": true,
+      "submenu": []
+    }
+  ]
+}

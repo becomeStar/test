@@ -1,0 +1,9 @@
+{
+  "scripts": [
+    {
+      "src": "https://maps.googleapis.com/maps/api/js?key=TEST-MAP-KEY&callback=initMap",
+      "async": true,
+      "defer": true
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "fixture": {
+    "status": 200,
+    "title": "Wagtail demo bakery Gallery",
+    "text": "Gallery Some of our best-baked images, from around the world. Breads 1 Breads 2 Breads 3 Breads 4 Breads 5 Breads 6 Yeast Bedouins Ølandshvedebrød Soda Bread Sandwich Bread",
+    "links": [],
+    "images": [
+      {
+        "background": "original_images/Olandshvedebrod_6082070226.jpg|fill-1920x600"
+      },
+      {
+        "alt": null,
+        "src": "original_images/breads1.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/breads2.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/breads3.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/breads4.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/bread5.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/bread6.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/yeast.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/Bedouins_making_bread.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/Olandshvedebrod_6082070226.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/soda_bread.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/sliced.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      }
+    ]
+  },
+  "with body": {
+    "status": 200,
+    "title": "Wagtail demo bakery Gallery",
+    "text": "Gallery Some of our best-baked images, from around the world. Breads 1 Breads 2 Breads 3 Breads 4 Breads 5 Breads 6 Yeast Bedouins Ølandshvedebrød Soda Bread Sandwich Bread",
+    "links": [],
+    "images": [
+      {
+        "background": "original_images/Olandshvedebrod_6082070226.jpg|fill-1920x600"
+      },
+      {
+        "alt": null,
+        "src": "original_images/breads1.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/breads2.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/breads3.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/breads4.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/bread5.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/bread6.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/yeast.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/Bedouins_making_bread.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/Olandshvedebrod_6082070226.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/soda_bread.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      },
+      {
+        "alt": null,
+        "src": "original_images/sliced.jpg|fill-285x200-c100",
+        "width": null,
+        "height": null
+      }
+    ]
+  }
+}

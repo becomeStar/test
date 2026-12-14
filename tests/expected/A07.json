@@ -1,0 +1,20 @@
+{
+  "logo": {
+    "text": "The Wagtail Bakery",
+    "href": "/"
+  },
+  "toggle": {
+    "label": "Mobile menu",
+    "text": "Toggle navigation",
+    "controls": "#main-navigation"
+  },
+  "toggled_menu_exists": true,
+  "scripts": [
+    "/static/js/jquery-1.12.4.min.js",
+    "/static/js/bootstrap.min.js"
+  ],
+  "scripts_served": {
+    "/static/js/jquery-1.12.4.min.js": 200,
+    "/static/js/bootstrap.min.js": 200
+  }
+}

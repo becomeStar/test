@@ -1,0 +1,190 @@
+{
+  "Mon 10:00 (MON 08-18)": {
+    "screen": {
+      "status": 200,
+      "title": "Wagtail demo bakery Hof",
+      "text": "Hof This location is currently open Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer. Opening hours MON: 8 a.m. - 6 p.m. TUES: 8 a.m. - 8 p.m. WED: 8 a.m. - 8 p.m. THUR: 8 a.m. - 5 p.m. FRI: 8 a.m. - 5 p.m. SAT: Closed SUN: Closed Address Hof 2, Lækjarhús, 785 Öræfi, Iceland Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake. Never say no to more Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert. Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes.",
+      "links": [],
+      "images": [
+        {
+          "background": "original_images/hof-cornell-university-filter.jpg|fill-1920x600"
+        }
+      ]
+    },
+    "address_lines": [
+      "Hof 2,",
+      "Lækjarhús,",
+      "785 Öræfi,",
+      "Iceland"
+    ],
+    "opening_hours_microdata": [
+      "MON: 08:00 - 18:00 UTC",
+      "TUES: 08:00 - 20:00 UTC",
+      "WED: 08:00 - 20:00 UTC",
+      "THUR: 08:00 - 17:00 UTC",
+      "FRI: 08:00 - 17:00 UTC",
+      "SAT: -- - -- UTC",
+      "SUN: -- - -- UTC"
+    ],
+    "map": {
+      "lat": [
+        "63.9095213",
+        "63.9095213"
+      ],
+      "lng": [
+        "-16.7093877",
+        "-16.7093877"
+      ],
+      "zoom": [
+        "15"
+      ],
+      "scrollwheel": [
+        "false"
+      ],
+      "marker_title": [
+        "Hof"
+      ]
+    }
+  },
+  "Mon 19:00 (after closing)": {
+    "screen": {
+      "status": 200,
+      "title": "Wagtail demo bakery Hof",
+      "text": "Hof Sorry, this location is currently closed Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer. Opening hours MON: 8 a.m. - 6 p.m. TUES: 8 a.m. - 8 p.m. WED: 8 a.m. - 8 p.m. THUR: 8 a.m. - 5 p.m. FRI: 8 a.m. - 5 p.m. SAT: Closed SUN: Closed Address Hof 2, Lækjarhús, 785 Öræfi, Iceland Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake. Never say no to more Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert. Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes.",
+      "links": [],
+      "images": [
+        {
+          "background": "original_images/hof-cornell-university-filter.jpg|fill-1920x600"
+        }
+      ]
+    },
+    "address_lines": [
+      "Hof 2,",
+      "Lækjarhús,",
+      "785 Öræfi,",
+      "Iceland"
+    ],
+    "opening_hours_microdata": [
+      "MON: 08:00 - 18:00 UTC",
+      "TUES: 08:00 - 20:00 UTC",
+      "WED: 08:00 - 20:00 UTC",
+      "THUR: 08:00 - 17:00 UTC",
+      "FRI: 08:00 - 17:00 UTC",
+      "SAT: -- - -- UTC",
+      "SUN: -- - -- UTC"
+    ],
+    "map": {
+      "lat": [
+        "63.9095213",
+        "63.9095213"
+      ],
+      "lng": [
+        "-16.7093877",
+        "-16.7093877"
+      ],
+      "zoom": [
+        "15"
+      ],
+      "scrollwheel": [
+        "false"
+      ],
+      "marker_title": [
+        "Hof"
+      ]
+    }
+  },
+  "Sat 10:00 (SAT closed)": {
+    "screen": {
+      "status": 200,
+      "title": "Wagtail demo bakery Hof",
+      "text": "Hof Sorry, this location is currently closed Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer. Opening hours MON: 8 a.m. - 6 p.m. TUES: 8 a.m. - 8 p.m. WED: 8 a.m. - 8 p.m. THUR: 8 a.m. - 5 p.m. FRI: 8 a.m. - 5 p.m. SAT: Closed SUN: Closed Address Hof 2, Lækjarhús, 785 Öræfi, Iceland Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake. Never say no to more Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert. Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes.",
+      "links": [],
+      "images": [
+        {
+          "background": "original_images/hof-cornell-university-filter.jpg|fill-1920x600"
+        }
+      ]
+    },
+    "address_lines": [
+      "Hof 2,",
+      "Lækjarhús,",
+      "785 Öræfi,",
+      "Iceland"
+    ],
+    "opening_hours_microdata": [
+      "MON: 08:00 - 18:00 UTC",
+      "TUES: 08:00 - 20:00 UTC",
+      "WED: 08:00 - 20:00 UTC",
+      "THUR: 08:00 - 17:00 UTC",
+      "FRI: 08:00 - 17:00 UTC",
+      "SAT: -- - -- UTC",
+      "SUN: -- - -- UTC"
+    ],
+    "map": {
+      "lat": [
+        "63.9095213",
+        "63.9095213"
+      ],
+      "lng": [
+        "-16.7093877",
+        "-16.7093877"
+      ],
+      "zoom": [
+        "15"
+      ],
+      "scrollwheel": [
+        "false"
+      ],
+      "marker_title": [
+        "Hof"
+      ]
+    }
+  },
+  "Mon 10:00 with MON closed checked": {
+    "screen": {
+      "status": 200,
+      "title": "Wagtail demo bakery Hof",
+      "text": "Hof This location is currently open Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer. Opening hours MON: Closed TUES: 8 a.m. - 8 p.m. WED: 8 a.m. - 8 p.m. THUR: 8 a.m. - 5 p.m. FRI: 8 a.m. - 5 p.m. SAT: Closed SUN: Closed Address Hof 2, Lækjarhús, 785 Öræfi, Iceland Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake. Never say no to more Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert. Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes.",
+      "links": [],
+      "images": [
+        {
+          "background": "original_images/hof-cornell-university-filter.jpg|fill-1920x600"
+        }
+      ]
+    },
+    "address_lines": [
+      "Hof 2,",
+      "Lækjarhús,",
+      "785 Öræfi,",
+      "Iceland"
+    ],
+    "opening_hours_microdata": [
+      "MON: 08:00 - 18:00 UTC",
+      "TUES: 08:00 - 20:00 UTC",
+      "WED: 08:00 - 20:00 UTC",
+      "THUR: 08:00 - 17:00 UTC",
+      "FRI: 08:00 - 17:00 UTC",
+      "SAT: -- - -- UTC",
+      "SUN: -- - -- UTC"
+    ],
+    "map": {
+      "lat": [
+        "63.9095213",
+        "63.9095213"
+      ],
+      "lng": [
+        "-16.7093877",
+        "-16.7093877"
+      ],
+      "zoom": [
+        "15"
+      ],
+      "scrollwheel": [
+        "false"
+      ],
+      "marker_title": [
+        "Hof"
+      ]
+    }
+  }
+}

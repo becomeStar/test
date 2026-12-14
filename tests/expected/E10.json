@@ -1,0 +1,54 @@
+{
+  "listing rows": [
+    [
+      "Submission date",
+      "Subject",
+      "Your Name",
+      "Your Email",
+      "Purpose",
+      "Body"
+    ],
+    [
+      "Dec. 14, 2026, 10 a.m.",
+      "Hello",
+      "Kim",
+      "kim@example.com",
+      "Question",
+      "Do you bake rye? Thanks."
+    ],
+    [
+      "Feb. 15, 2019, 4:56 p.m.",
+      "What's up?",
+      "Scot Hacker",
+      "shacker@birdhouse.org",
+      "Feedback",
+      "Love what you guys are doing with the site so far."
+    ]
+  ],
+  "csv": [
+    [
+      "Submission date",
+      "Subject",
+      "Your Name",
+      "Your Email",
+      "Purpose",
+      "Body"
+    ],
+    [
+      "2019-02-15 16:56:48.939000+00:00",
+      "What's up?",
+      "Scot Hacker",
+      "shacker@birdhouse.org",
+      "Feedback",
+      "Love what you guys are doing with the site so far."
+    ],
+    [
+      "2026-12-14 10:00:00+00:00",
+      "Hello",
+      "Kim",
+      "kim@example.com",
+      "Question",
+      "Do you bake rye?\nThanks."
+    ]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "links": [
+    {
+      "href": "https://github.com/wagtail/wagtail",
+      "target": null
+    },
+    {
+      "href": "https://twitter.com/wagtailcms",
+      "target": "_blank"
+    },
+    {
+      "href": "https://wagtail.org/",
+      "target": "_blank"
+    }
+  ]
+}

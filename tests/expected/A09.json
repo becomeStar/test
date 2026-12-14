@@ -1,0 +1,10 @@
+{
+  "redirect_chain": [
+    [
+      "/blog/",
+      302
+    ]
+  ],
+  "message_shown": "There are no blog posts tagged with \"nope\"",
+  "message_on_next_page": null
+}

@@ -1,0 +1,14 @@
+{
+  "404": {
+    "status": 404,
+    "title": "Wagtail demo bakery",
+    "text": "Page not found Sorry, this page could not be found.",
+    "has_site_menu": true
+  },
+  "500": {
+    "status": 500,
+    "title": "Internal server error",
+    "text": "Internal server error Sorry, there seems to be an error. Please try again soon.",
+    "has_site_menu": false
+  }
+}

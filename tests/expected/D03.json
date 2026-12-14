@@ -1,0 +1,46 @@
+{
+  "12 results first page": {
+    "results": [
+      "Paging Loaf 01",
+      "Paging Loaf 02",
+      "Paging Loaf 03",
+      "Paging Loaf 04",
+      "Paging Loaf 05",
+      "Paging Loaf 06",
+      "Paging Loaf 07",
+      "Paging Loaf 08",
+      "Paging Loaf 09",
+      "Paging Loaf 10"
+    ],
+    "links_outside_results": []
+  },
+  "12 results &page=2": {
+    "results": [
+      "Paging Loaf 11",
+      "Paging Loaf 12"
+    ],
+    "links_outside_results": []
+  },
+  "12 results &page=abc": {
+    "results": [
+      "Paging Loaf 01",
+      "Paging Loaf 02",
+      "Paging Loaf 03",
+      "Paging Loaf 04",
+      "Paging Loaf 05",
+      "Paging Loaf 06",
+      "Paging Loaf 07",
+      "Paging Loaf 08",
+      "Paging Loaf 09",
+      "Paging Loaf 10"
+    ],
+    "links_outside_results": []
+  },
+  "12 results &page=99": {
+    "results": [
+      "Paging Loaf 11",
+      "Paging Loaf 12"
+    ],
+    "links_outside_results": []
+  }
+}

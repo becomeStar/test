@@ -1,0 +1,12 @@
+{
+  "fixture site 127.0.0.1:8000": {
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/62/",
+    "html_url": "http://127.0.0.1:8000/blog/wild-yeast/",
+    "parent_html_url": "http://127.0.0.1:8000/blog/"
+  },
+  "site bakery.example.com:443": {
+    "detail_url": "https://bakery.example.com/api/v2/pages/62/",
+    "html_url": "https://bakery.example.com/blog/wild-yeast/",
+    "parent_html_url": "https://bakery.example.com/blog/"
+  }
+}

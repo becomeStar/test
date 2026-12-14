@@ -1,0 +1,90 @@
+{
+  "form screen": {
+    "status": 200,
+    "title": "Wagtail demo bakery Contact Us",
+    "text": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What's on your mind?",
+    "links": [],
+    "images": []
+  },
+  "form fields": [
+    {
+      "tag": "input",
+      "name": "csrfmiddlewaretoken",
+      "type": "hidden",
+      "value": null,
+      "required": false,
+      "options": []
+    },
+    {
+      "tag": "input",
+      "name": "subject",
+      "type": "text",
+      "value": null,
+      "required": true,
+      "options": []
+    },
+    {
+      "tag": "input",
+      "name": "your_name",
+      "type": "text",
+      "value": null,
+      "required": true,
+      "options": []
+    },
+    {
+      "tag": "input",
+      "name": "your_email",
+      "type": "email",
+      "value": "you@example.com",
+      "required": true,
+      "options": []
+    },
+    {
+      "tag": "select",
+      "name": "purpose",
+      "type": null,
+      "value": null,
+      "required": false,
+      "options": [
+        "Comment",
+        "Question",
+        "Feedback"
+      ]
+    },
+    {
+      "tag": "textarea",
+      "name": "body",
+      "type": null,
+      "value": null,
+      "required": true,
+      "options": []
+    },
+    {
+      "tag": "input",
+      "name": null,
+      "type": "submit",
+      "value": null,
+      "required": false,
+      "options": []
+    }
+  ],
+  "form method": "POST",
+  "form action": "/contact-us/",
+  "empty submit": {
+    "status": 200,
+    "title": "Wagtail demo bakery Contact Us",
+    "text": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. This field is required. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What's on your mind?",
+    "links": [],
+    "images": []
+  },
+  "empty submit saved": 0,
+  "valid submit": {
+    "status": 200,
+    "title": "Wagtail demo bakery Contact Us",
+    "text": "Contact Us Thanks! We've received your message and will get back to you shortly.",
+    "links": [],
+    "images": []
+  },
+  "valid submit redirect": null,
+  "valid submit saved": 1
+}

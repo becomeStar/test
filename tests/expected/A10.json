@@ -1,0 +1,21 @@
+{
+  "anonymous": [],
+  "editor": [
+    {
+      "text": "Go to Wagtail admin",
+      "href": "/admin/"
+    },
+    {
+      "text": "Show in Explorer",
+      "href": "/admin/pages/60/"
+    },
+    {
+      "text": "Edit this page",
+      "href": "/admin/pages/76/edit/"
+    },
+    {
+      "text": "Add a child page",
+      "href": "/admin/pages/76/add_subpage/"
+    }
+  ]
+}

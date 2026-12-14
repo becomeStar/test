@@ -1,0 +1,26 @@
+{
+  "icons_used": [
+    "fa-circle",
+    "fa-github",
+    "fa-home",
+    "fa-inverse",
+    "fa-lg",
+    "fa-link",
+    "fa-stack",
+    "fa-stack-1x",
+    "fa-stack-2x",
+    "fa-twitter"
+  ],
+  "defined_in_css": {
+    "fa-circle": true,
+    "fa-github": true,
+    "fa-home": true,
+    "fa-inverse": true,
+    "fa-lg": true,
+    "fa-link": true,
+    "fa-stack": true,
+    "fa-stack-1x": true,
+    "fa-stack-2x": true,
+    "fa-twitter": true
+  }
+}

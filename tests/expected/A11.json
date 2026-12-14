@@ -1,0 +1,41 @@
+{
+  "/": [
+    "template-home-page"
+  ],
+  "/breads/": [
+    "template-breads-index-page"
+  ],
+  "/breads/anpan/": [
+    "template-bread-page"
+  ],
+  "/locations/": [
+    "template-locations-index-page"
+  ],
+  "/locations/new-york/": [
+    "template-location-page"
+  ],
+  "/blog/": [
+    "template-blog-index-page"
+  ],
+  "/blog/wild-yeast/": [
+    "template-blog-page"
+  ],
+  "/blog/tags/yeast/": [
+    "template-"
+  ],
+  "/gallery/": [
+    "template-gallery-page"
+  ],
+  "/contact-us/": [
+    "template-form-page"
+  ],
+  "/about/": [
+    "template-standard-page"
+  ],
+  "/search/": [
+    "template-"
+  ],
+  "/nonexistent/": [
+    "template-404"
+  ]
+}

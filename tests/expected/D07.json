@@ -1,0 +1,34 @@
+{
+  "q=bread with a promotion for /about/": {
+    "status": 200,
+    "title": "Wagtail demo bakery",
+    "text": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+    "links": [
+      {
+        "text": "Bagel",
+        "href": "/breads/bagel/"
+      },
+      {
+        "text": "Black bread",
+        "href": "/breads/black-bread/"
+      },
+      {
+        "text": "Bread and Circuses",
+        "href": "/blog/bread-circuses/"
+      },
+      {
+        "text": "The Great Icelandic Baking Show",
+        "href": "/blog/icelandic-baking/"
+      },
+      {
+        "text": "The Joy of (Baking) Soda",
+        "href": "/blog/joy-baking-soda/"
+      },
+      {
+        "text": "The Greatest Thing Since Sliced Bread",
+        "href": "/blog/sliced-bread/"
+      }
+    ],
+    "images": []
+  }
+}

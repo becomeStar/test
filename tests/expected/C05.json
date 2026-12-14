@@ -1,0 +1,15 @@
+{
+  "screen": {
+    "status": 200,
+    "title": "Wagtail demo bakery Blocks embeds",
+    "text": "Blocks embeds",
+    "links": [],
+    "images": []
+  },
+  "iframes": [
+    {
+      "src": "https://video.example.com/watch?v=1",
+      "title": "Example video"
+    }
+  ]
+}

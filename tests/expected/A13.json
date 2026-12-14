@@ -1,0 +1,100 @@
+{
+  "files": [
+    {
+      "url": "/static/css/bootstrap.min.css",
+      "status": 200
+    },
+    {
+      "url": "/static/wagtailfontawesome/css/fontawesome.css",
+      "status": 200
+    },
+    {
+      "url": "/static/css/font-alegreya.css",
+      "status": 200
+    },
+    {
+      "url": "/static/css/font-lato.css",
+      "status": 200
+    },
+    {
+      "url": "/static/css/main.css",
+      "status": 200
+    },
+    {
+      "url": "/static/css/font-lora.css",
+      "status": 200
+    },
+    {
+      "url": "/static/css/font-open-sans.css",
+      "status": 200
+    },
+    {
+      "url": "/static/js/jquery-1.12.4.min.js",
+      "status": 200
+    },
+    {
+      "url": "/static/js/bootstrap.min.js",
+      "status": 200
+    },
+    {
+      "url": "original_images/Breads_1.jpg|fill-200x200-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/Anadama_bread_1.jpg|fill-180x140-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/Bean-jam-bunanpankatori-cityjapan.JPG|fill-180x140-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG|fill-180x140-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/Arepa_asada.JPG|fill-180x140-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/hof-cornell-university-filter.jpg|fill-430x210-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/reykjavik-sverrir-thorolfsson.jpg|fill-430x210-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/vik.jpg|fill-430x210-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/yeast.jpg|fill-430x254-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/Bedouins_making_bread.jpg|fill-430x254-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/Olandshvedebrod_6082070226.jpg|fill-430x254-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/bakingsoda.jpg|fill-430x254-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/sliced.jpg|fill-430x254-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/bostoncream.jpg|fill-430x254-c100",
+      "status": 200
+    },
+    {
+      "url": "original_images/breads1.jpg|fill-1920x600",
+      "status": 200
+    }
+  ]
+}

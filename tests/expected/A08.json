@@ -1,0 +1,17 @@
+{
+  "form": {
+    "action": "/search",
+    "method": "get",
+    "inputs": [
+      {
+        "name": "q",
+        "placeholder": "Search the site"
+      }
+    ]
+  },
+  "submit": {
+    "status": 301,
+    "location": "/search/?q=bread"
+  },
+  "after_redirect": "Wagtail demo bakery"
+}

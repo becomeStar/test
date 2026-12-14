@@ -1,0 +1,7 @@
+captured_at: 2026-12-14T08:59:20Z
+source: git archive legacy-start (commit e6ce35a) + tests/ from working tree
+python: 3.10.22
+django: 4.0.10
+wagtail: 2.16.3
+data: bakerydemo/base/fixtures/bakerydemo.json (load_initial_data 순서), 시각 고정 2026-12-14 10:00 UTC
+command: BAKERY_CAPTURE=1 BAKERY_EXPECTED_DIR=<dir> .venv/bin/python manage.py test tests

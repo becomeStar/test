@@ -1,0 +1,36 @@
+{
+  "q=zebra": {
+    "status": 200,
+    "title": "Wagtail demo bakery",
+    "text": "Search results You searched for “zebra” Bread Striped Loaf Location: Striped Bakery Blog post: Zebra Blog A blog post about zebras.",
+    "links": [
+      {
+        "text": "Striped Loaf",
+        "href": "/breads/striped-loaf/"
+      },
+      {
+        "text": "Striped Bakery",
+        "href": "/locations/striped/"
+      },
+      {
+        "text": "Zebra Blog",
+        "href": "/blog/zebra-blog/"
+      }
+    ],
+    "images": []
+  },
+  "no query": {
+    "status": 200,
+    "title": "Wagtail demo bakery",
+    "text": "Search results You didn’t search for anything!",
+    "links": [],
+    "images": []
+  },
+  "no results": {
+    "status": 200,
+    "title": "Wagtail demo bakery",
+    "text": "Search results No results found",
+    "links": [],
+    "images": []
+  }
+}

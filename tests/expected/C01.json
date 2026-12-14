@@ -1,0 +1,23 @@
+{
+  "screen": {
+    "status": 200,
+    "title": "Wagtail demo bakery Blocks headings",
+    "text": "Blocks headings Heading Two Heading Three Heading Four",
+    "links": [],
+    "images": []
+  },
+  "headings": [
+    [
+      "h2",
+      "Heading Two"
+    ],
+    [
+      "h3",
+      "Heading Three"
+    ],
+    [
+      "h4",
+      "Heading Four"
+    ]
+  ]
+}
