@@ -1,0 +1,16 @@
+{% extends "wagtailadmin/userbar/base.html" %}
+{% load bakery_admin %}
+
+{% block js %}
+    {{ block.super }}
+    {# Keep editor navigation available when JavaScript is unavailable. #}
+    <noscript>
+        <nav aria-label="Wagtail quick actions">
+            <ul>
+                {% for item in items %}
+                    {% if '<a ' in item %}{{ item|local_admin_links }}{% endif %}
+                {% endfor %}
+            </ul>
+        </nav>
+    </noscript>
+{% endblock %}

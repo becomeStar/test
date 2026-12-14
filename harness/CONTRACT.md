@@ -17,7 +17,16 @@
   - Wagtail은 키트 상한이 8.1.0이다. `setup/kit.json`의 exclude_newer가 2026-12-05라서 8.1.1은 쓸 수 없다.
 - 유저가 쓰는 기능은 그대로 둔다(`notes/request.md`).
 - 목표 판으로 한 번에 올린다(`CLAUDE.md` 「공통 규칙」).
-  - 주의: StreamField 변환(P-10)과 검색어 기록 이동(P-08)은 중간 판에서만 하는 길이 문서에 있다. 이 충돌은 「열린 문제」에 둔다.
+  - 공식 중간 판 절차를 대체하는 직접 이전 마이그레이션을 추가했다. 현재 SQLite DB 사본과 빈 DB에서 검증했다(`notes/upgrade-result.md`).
+
+## 이번 업그레이드의 승인 범위 (2026-12-14)
+
+- 사용자가 계획을 승인했다. 키트 Python 3.12.16으로 `.venv312`를 만들고, `requirements/base.txt`를 목표 판으로 변경한다.
+- 이번 작업에서는 기능 테스트가 실패하면 앱 코드와 호환 템플릿을 고치고 재실행한다. `tests/` 전체와 기대값은 변경하지 않는다. 커밋·태그는 사용자가 한다.
+- 관리 명령에는 `--settings=bakerydemo.settings.upgrade`를 사용한다. DB·미디어·정적 파일 수집 경로는 `data/upgrade/` 아래다. 원본 `.venv`·`bakerydemodb`·미디어와 `legacy-start`는 보존한다.
+- `bakerydemo/static/wagtailfontawesome/`에 원본 패키지와 동일한 CSS·폰트를 추가하는 것은 정적 자원 변경 금지의 제한적 예외다. 기존 테마 CSS·JS·업로드 원본은 변경하지 않는다.
+- 과거 StreamField의 TEXT 상태는 `base/migration_fields.py`로 보존하고, 새 마이그레이션에서 JSON으로 변경한다. 검색 기록은 옛 테이블 삭제 전에 복사하고, 기존 추천의 FK를 전환한 뒤 삭제하도록 의존성을 지정한다.
+- 운영 배포와 운영 테스트 3행은 기존대로 범위 미정이다. Docker의 Python 표기는 갱신하지만 운영 이미지 빌드·ES·S3/GCS 전환의 완료를 뜻하지 않는다.
 
 ## 유지할 기능 (회귀 테스트: 올리기 전후 모두 통과)
 
@@ -109,7 +118,11 @@
 | `bakerydemo/base/blocks.py` · `base/templatetags/navigation_tags.py` · `base/management/commands/load_initial_data.py` | `wagtail.core` | P-04, P-09 |
 | `bakerydemo/search/views.py` | `wagtail.core`, `Query` 이동 | P-04, P-08 |
 | `bakerydemo/base/wagtail_hooks.py` | ModelAdmin | P-07 |
-| `bakerydemo/templates/includes/head.html` | `fontawesome_css` 대체(이 한 곳만, 화면 출력은 그대로) | P-03 |
+| `bakerydemo/templates/includes/head.html` | `fontawesome_css` 대체, 기존 CSS·폰트 유지 | P-03 |
+| `bakerydemo/templates/wagtailadmin/base.html` · `userbar/base.html`, `base/templatetags/bakery_admin.py` | 편집자 링크의 JS 없는 fallback과 문의 데이터 표를 먼저 배치 | A10, E10 |
+| `bakerydemo/search/backends.py` · `search/sqlite.py`, `api.py` | 원본 검색의 ID 처리·순서, find 주소 보존 | D01~D07, E01, E03 |
+| `bakerydemo/base/migration_fields.py` · `settings/upgrade.py` | 과거 TEXT 필드 상태 보존과 사본 전용 설정 | P-05, P-10, D-4 |
+| `bakerydemo/static/wagtailfontawesome/` | 원본 패키지의 동일 CSS·폰트를 별도 의존성 없이 제공 | P-03 |
 | `bakerydemo/*/migrations/` 기존 8개와 새 마이그레이션 | `wagtail.core` import, StreamField JSON 변환 | P-05, P-10 |
 | `bakerydemo/base/fixtures/bakerydemo.json` | 옮겨진 검색어 모델 | P-09 |
 | (범위 미정) `requirements/production.txt` · `bakerydemo/settings/production.py` | 운영 ES, `STORAGES`, 운영 패키지 | P-11~P-13 |
@@ -121,14 +134,14 @@
 | `tests/expected/**` | 기대값(2022 원본 출력). CLAUDE.md 「폴더」 |
 | `.venv/` | 2022 원본 가상환경. 새 판은 다른 가상환경(예: `.venv312/`, `.gitignore`의 `.venv*/`로 무시됨)에 설치한다 |
 | `bakerydemodb` | 실제 DB. 마이그레이션 시험은 사본으로 한다(D-4) |
-| `bakerydemo/templates/` 중 `includes/head.html` 밖의 파일 | 화면 출력이 기대값이다(B1~B11) |
-| `bakerydemo/static/` · `bakerydemo/media/` | 화면 자원과 업로드 원본 |
+| 기존 공개 템플릿 중 `includes/head.html` 밖의 파일 | 화면 출력이 기대값이다(B1~B11). 새 관리자 호환 템플릿은 위 승인 범위에 포함 |
+| 기존 `bakerydemo/static/` · `bakerydemo/media/` 파일 | 화면 자원과 업로드 원본. 새 `static/wagtailfontawesome/`만 승인된 예외 |
 | `notes/request.md` · `notes/keep.md` | 사용자의 요청과 체크리스트(고칠 일이 생기면 묻는다) |
 | `.claude/` · `CLAUDE.md` | 고치기 전에 묻는다(CLAUDE.md 「폴더」) |
 
 ## 열린 문제 (사용자가 정할 것)
 
-- 「한 번에 올린다」와 중간 판에서만 하는 작업(P-08 데이터 이동, P-10 StreamField 변환)이 부딪힌다.
+- P-08·P-10의 직접 이전 경로는 현재 SQLite 사본에서 검증했다. 실제 DB에 적용하는 일은 이번 범위에 포함하지 않는다.
 - 운영 3행(A14·D06·E12)을 범위에 넣을지 정해야 한다. 포함하면 운영 환경과 원본 운영 출력 기대값이 필요하다. 개발 환경의 DB·메일 결과는 D05·E10·E11의 원본 기대값으로 비교한다. 실제 DB 사본의 기록 이전 검증(D-4, P-08·P-18)은 별도로 남는다.
 - 실제 DB가 이미 2022 원본과 다르다. 분석 중의 `/search/?q=bread` 호출 두 번으로 검색어 `bread`(2026-12-14, 2회)가 늘었다. 픽스처에는 chocolate·london·circus 3건뿐이다.
 
